@@ -7,7 +7,9 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const folder = mkdtempSync(path.join(tmpdir(), "solar-icons-"));
-const run = (command, args, cwd) => execFileSync(command, args, { cwd, stdio: ["ignore", "ignore", "inherit"] });
+// `npm publish --dry-run` passes its flag on, and `npm pack` would then write no file.
+const env = { ...process.env, npm_config_dry_run: "false" };
+const run = (command, args, cwd) => execFileSync(command, args, { cwd, env, stdio: ["ignore", "ignore", "inherit"] });
 
 try {
     run("npm", ["pack", "--silent", "--ignore-scripts", "--pack-destination", folder], root);
