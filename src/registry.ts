@@ -6,6 +6,7 @@
  */
 import type { IconRegistry } from "./types";
 import { AccessibilityIcon } from "./accessibility/index.ts";
+import { AddIcon } from "./add/index.ts";
 import { AddCircleIcon } from "./add-circle/index.ts";
 import { AddFolderIcon } from "./add-folder/index.ts";
 import { AddSquareIcon } from "./add-square/index.ts";
@@ -19,13 +20,14 @@ import { AirbudsCaseOpenIcon } from "./airbuds-case-open/index.ts";
 import { AirbudsChargeIcon } from "./airbuds-charge/index.ts";
 import { AirbudsCheckIcon } from "./airbuds-check/index.ts";
 import { AirbudsLeftIcon } from "./airbuds-left/index.ts";
-import { AirbudsRemoveIcon } from "./airbuds-remove/index.ts";
 import { AirbudsRightIcon } from "./airbuds-right/index.ts";
+import { AirbudsXIcon } from "./airbuds-x/index.ts";
+import { AirplaneIcon } from "./airplane/index.ts";
 import { AlarmIcon } from "./alarm/index.ts";
-import { AlarmAddIcon } from "./alarm-add/index.ts";
+import { AlarmMinusIcon } from "./alarm-minus/index.ts";
 import { AlarmPauseIcon } from "./alarm-pause/index.ts";
 import { AlarmPlayIcon } from "./alarm-play/index.ts";
-import { AlarmRemoveIcon } from "./alarm-remove/index.ts";
+import { AlarmPlusIcon } from "./alarm-plus/index.ts";
 import { AlarmSleepIcon } from "./alarm-sleep/index.ts";
 import { AlarmTurnOffIcon } from "./alarm-turn-off/index.ts";
 import { AlbumIcon } from "./album/index.ts";
@@ -41,27 +43,40 @@ import { AltArrowDownIcon } from "./alt-arrow-down/index.ts";
 import { AltArrowLeftIcon } from "./alt-arrow-left/index.ts";
 import { AltArrowRightIcon } from "./alt-arrow-right/index.ts";
 import { AltArrowUpIcon } from "./alt-arrow-up/index.ts";
+import { AnchorIcon } from "./anchor/index.ts";
+import { AppleIcon } from "./apple/index.ts";
 import { ArchiveIcon } from "./archive/index.ts";
 import { ArchiveCheckIcon } from "./archive-check/index.ts";
 import { ArchiveDownIcon } from "./archive-down/index.ts";
 import { ArchiveDownMinimalisticIcon } from "./archive-down-minimalistic/index.ts";
 import { ArchiveMinimalisticIcon } from "./archive-minimalistic/index.ts";
+import { ArchiveMinimalisticXIcon } from "./archive-minimalistic-x/index.ts";
 import { ArchiveUpIcon } from "./archive-up/index.ts";
 import { ArchiveUpMinimalisticIcon } from "./archive-up-minimalistic/index.ts";
+import { ArchiveXIcon } from "./archive-x/index.ts";
 import { ArmchairIcon } from "./armchair/index.ts";
 import { Armchair2Icon } from "./armchair-2/index.ts";
 import { ArrowDownIcon } from "./arrow-down/index.ts";
+import { ArrowDownFromLineIcon } from "./arrow-down-from-line/index.ts";
+import { ArrowDownToLineIcon } from "./arrow-down-to-line/index.ts";
 import { ArrowLeftIcon } from "./arrow-left/index.ts";
 import { ArrowLeftDownIcon } from "./arrow-left-down/index.ts";
+import { ArrowLeftFromLineIcon } from "./arrow-left-from-line/index.ts";
+import { ArrowLeftToLineIcon } from "./arrow-left-to-line/index.ts";
 import { ArrowLeftUpIcon } from "./arrow-left-up/index.ts";
 import { ArrowRightIcon } from "./arrow-right/index.ts";
 import { ArrowRightDownIcon } from "./arrow-right-down/index.ts";
+import { ArrowRightFromLineIcon } from "./arrow-right-from-line/index.ts";
+import { ArrowRightToLineIcon } from "./arrow-right-to-line/index.ts";
 import { ArrowRightUpIcon } from "./arrow-right-up/index.ts";
 import { ArrowToDownLeftIcon } from "./arrow-to-down-left/index.ts";
 import { ArrowToDownRightIcon } from "./arrow-to-down-right/index.ts";
 import { ArrowToTopLeftIcon } from "./arrow-to-top-left/index.ts";
 import { ArrowToTopRightIcon } from "./arrow-to-top-right/index.ts";
 import { ArrowUpIcon } from "./arrow-up/index.ts";
+import { ArrowUpFromLineIcon } from "./arrow-up-from-line/index.ts";
+import { ArrowUpToLineIcon } from "./arrow-up-to-line/index.ts";
+import { AsteriskIcon } from "./asterisk/index.ts";
 import { AsteroidIcon } from "./asteroid/index.ts";
 import { AtomIcon } from "./atom/index.ts";
 import { AugmentedRealityIcon } from "./augmented-reality/index.ts";
@@ -74,16 +89,22 @@ import { Bag3Icon } from "./bag-3/index.ts";
 import { Bag4Icon } from "./bag-4/index.ts";
 import { Bag5Icon } from "./bag-5/index.ts";
 import { BagCheckIcon } from "./bag-check/index.ts";
-import { BagCrossIcon } from "./bag-cross/index.ts";
 import { BagHeartIcon } from "./bag-heart/index.ts";
 import { BagMusicIcon } from "./bag-music/index.ts";
 import { BagMusic2Icon } from "./bag-music-2/index.ts";
 import { BagSmileIcon } from "./bag-smile/index.ts";
+import { BagXIcon } from "./bag-x/index.ts";
 import { BalloonIcon } from "./balloon/index.ts";
 import { BallsIcon } from "./balls/index.ts";
+import { BankIcon } from "./bank/index.ts";
 import { BanknoteIcon } from "./banknote/index.ts";
 import { Banknote2Icon } from "./banknote-2/index.ts";
+import { BanknoteCheckIcon } from "./banknote-check/index.ts";
+import { BanknoteXIcon } from "./banknote-x/index.ts";
 import { BarChairIcon } from "./bar-chair/index.ts";
+import { BarcodeIcon } from "./barcode/index.ts";
+import { BarcodeScanIcon } from "./barcode-scan/index.ts";
+import { BaseballIcon } from "./baseball/index.ts";
 import { BasketballIcon } from "./basketball/index.ts";
 import { BathIcon } from "./bath/index.ts";
 import { BatteryChargeIcon } from "./battery-charge/index.ts";
@@ -100,21 +121,33 @@ import { BedsideTable2Icon } from "./bedside-table-2/index.ts";
 import { BedsideTable3Icon } from "./bedside-table-3/index.ts";
 import { BedsideTable4Icon } from "./bedside-table-4/index.ts";
 import { BellIcon } from "./bell/index.ts";
+import { BellCheckIcon } from "./bell-check/index.ts";
+import { BellMinusIcon } from "./bell-minus/index.ts";
 import { BellOffIcon } from "./bell-off/index.ts";
+import { BellPlusIcon } from "./bell-plus/index.ts";
 import { BellRingIcon } from "./bell-ring/index.ts";
+import { BellXIcon } from "./bell-x/index.ts";
 import { BenzeneRingIcon } from "./benzene-ring/index.ts";
+import { BicepsFlexedIcon } from "./biceps-flexed/index.ts";
+import { BicycleIcon } from "./bicycle/index.ts";
 import { BicyclingIcon } from "./bicycling/index.ts";
 import { BicyclingRoundIcon } from "./bicycling-round/index.ts";
 import { BillIcon } from "./bill/index.ts";
 import { Bill2Icon } from "./bill-2/index.ts";
 import { BillCheckIcon } from "./bill-check/index.ts";
-import { BillCrossIcon } from "./bill-cross/index.ts";
 import { BillListIcon } from "./bill-list/index.ts";
+import { BillXIcon } from "./bill-x/index.ts";
+import { BinocularsIcon } from "./binoculars/index.ts";
+import { BirdIcon } from "./bird/index.ts";
+import { BitcoinIcon } from "./bitcoin/index.ts";
 import { BlackHoleIcon } from "./black-hole/index.ts";
 import { BlackHole2Icon } from "./black-hole-2/index.ts";
 import { BlackHole3Icon } from "./black-hole-3/index.ts";
+import { BlendIcon } from "./blend/index.ts";
+import { BlocksIcon } from "./blocks/index.ts";
 import { BluetoothIcon } from "./bluetooth/index.ts";
 import { BluetoothCircleIcon } from "./bluetooth-circle/index.ts";
+import { BluetoothOffIcon } from "./bluetooth-off/index.ts";
 import { BluetoothSquareIcon } from "./bluetooth-square/index.ts";
 import { BluetoothWaveIcon } from "./bluetooth-wave/index.ts";
 import { BodyIcon } from "./body/index.ts";
@@ -134,34 +167,62 @@ import { BookIcon } from "./book/index.ts";
 import { Book2Icon } from "./book-2/index.ts";
 import { BookBookmarkIcon } from "./book-bookmark/index.ts";
 import { BookBookmarkMinimalisticIcon } from "./book-bookmark-minimalistic/index.ts";
+import { BookCheckIcon } from "./book-check/index.ts";
+import { BookLockIcon } from "./book-lock/index.ts";
 import { BookMinimalisticIcon } from "./book-minimalistic/index.ts";
+import { BookMinusIcon } from "./book-minus/index.ts";
+import { BookPlusIcon } from "./book-plus/index.ts";
+import { BookSearchIcon } from "./book-search/index.ts";
+import { BookXIcon } from "./book-x/index.ts";
 import { BookmarkIcon } from "./bookmark/index.ts";
+import { BookmarkCheckIcon } from "./bookmark-check/index.ts";
 import { BookmarkCircleIcon } from "./bookmark-circle/index.ts";
+import { BookmarkMinusIcon } from "./bookmark-minus/index.ts";
+import { BookmarkOffIcon } from "./bookmark-off/index.ts";
 import { BookmarkOpenedIcon } from "./bookmark-opened/index.ts";
+import { BookmarkPlusIcon } from "./bookmark-plus/index.ts";
 import { BookmarkSquareIcon } from "./bookmark-square/index.ts";
 import { BookmarkSquareMinimalisticIcon } from "./bookmark-square-minimalistic/index.ts";
+import { BookmarkXIcon } from "./bookmark-x/index.ts";
 import { BoomboxIcon } from "./boombox/index.ts";
+import { BotIcon } from "./bot/index.ts";
+import { BotOffIcon } from "./bot-off/index.ts";
+import { BotPlusIcon } from "./bot-plus/index.ts";
+import { BotXIcon } from "./bot-x/index.ts";
 import { BottleIcon } from "./bottle/index.ts";
+import { BowArrowIcon } from "./bow-arrow/index.ts";
 import { BowlingIcon } from "./bowling/index.ts";
 import { BoxIcon } from "./box/index.ts";
 import { BoxMinimalisticIcon } from "./box-minimalistic/index.ts";
+import { BoxingGloveIcon } from "./boxing-glove/index.ts";
+import { BracesIcon } from "./braces/index.ts";
+import { BracketsIcon } from "./brackets/index.ts";
+import { BrainIcon } from "./brain/index.ts";
 import { BranchingPathsDownIcon } from "./branching-paths-down/index.ts";
 import { BranchingPathsUpIcon } from "./branching-paths-up/index.ts";
 import { BroomIcon } from "./broom/index.ts";
+import { BrushCrossPenIcon } from "./brush-cross-pen/index.ts";
 import { BugIcon } from "./bug/index.ts";
 import { BugMinimalisticIcon } from "./bug-minimalistic/index.ts";
+import { BugOffIcon } from "./bug-off/index.ts";
 import { BuildingsIcon } from "./buildings/index.ts";
 import { Buildings2Icon } from "./buildings-2/index.ts";
 import { Buildings3Icon } from "./buildings-3/index.ts";
+import { BurgerIcon } from "./burger/index.ts";
 import { BusIcon } from "./bus/index.ts";
+import { ButterflyIcon } from "./butterfly/index.ts";
+import { CakeIcon } from "./cake/index.ts";
 import { CalculatorIcon } from "./calculator/index.ts";
 import { CalculatorMinimalisticIcon } from "./calculator-minimalistic/index.ts";
 import { CalendarIcon } from "./calendar/index.ts";
-import { CalendarAddIcon } from "./calendar-add/index.ts";
+import { CalendarCheckIcon } from "./calendar-check/index.ts";
 import { CalendarDateIcon } from "./calendar-date/index.ts";
 import { CalendarMarkIcon } from "./calendar-mark/index.ts";
 import { CalendarMinimalisticIcon } from "./calendar-minimalistic/index.ts";
+import { CalendarPlusIcon } from "./calendar-plus/index.ts";
+import { CalendarRangeIcon } from "./calendar-range/index.ts";
 import { CalendarSearchIcon } from "./calendar-search/index.ts";
+import { CalendarXIcon } from "./calendar-x/index.ts";
 import { CallCancelIcon } from "./call-cancel/index.ts";
 import { CallCancelRoundedIcon } from "./call-cancel-rounded/index.ts";
 import { CallChatIcon } from "./call-chat/index.ts";
@@ -171,10 +232,12 @@ import { CallDroppedRoundedIcon } from "./call-dropped-rounded/index.ts";
 import { CallMedicineIcon } from "./call-medicine/index.ts";
 import { CallMedicineRoundedIcon } from "./call-medicine-rounded/index.ts";
 import { CameraIcon } from "./camera/index.ts";
-import { CameraAddIcon } from "./camera-add/index.ts";
 import { CameraMinimalisticIcon } from "./camera-minimalistic/index.ts";
+import { CameraOffIcon } from "./camera-off/index.ts";
+import { CameraPlusIcon } from "./camera-plus/index.ts";
 import { CameraRotateIcon } from "./camera-rotate/index.ts";
 import { CameraSquareIcon } from "./camera-square/index.ts";
+import { CarIcon } from "./car/index.ts";
 import { CarBatteryIcon } from "./car-battery/index.ts";
 import { CardIcon } from "./card/index.ts";
 import { Card2Icon } from "./card-2/index.ts";
@@ -189,13 +252,13 @@ import { Cart3Icon } from "./cart-3/index.ts";
 import { Cart4Icon } from "./cart-4/index.ts";
 import { Cart5Icon } from "./cart-5/index.ts";
 import { CartCheckIcon } from "./cart-check/index.ts";
-import { CartCrossIcon } from "./cart-cross/index.ts";
 import { CartLargeIcon } from "./cart-large/index.ts";
 import { CartLarge2Icon } from "./cart-large-2/index.ts";
 import { CartLarge3Icon } from "./cart-large-3/index.ts";
 import { CartLarge4Icon } from "./cart-large-4/index.ts";
 import { CartLargeMinimalisticIcon } from "./cart-large-minimalistic/index.ts";
 import { CartPlusIcon } from "./cart-plus/index.ts";
+import { CartXIcon } from "./cart-x/index.ts";
 import { CaseIcon } from "./case/index.ts";
 import { CaseMinimalisticIcon } from "./case-minimalistic/index.ts";
 import { CaseRoundIcon } from "./case-round/index.ts";
@@ -209,36 +272,68 @@ import { Chair2Icon } from "./chair-2/index.ts";
 import { ChandelierIcon } from "./chandelier/index.ts";
 import { ChartIcon } from "./chart/index.ts";
 import { Chart2Icon } from "./chart-2/index.ts";
+import { ChartAreaIcon } from "./chart-area/index.ts";
+import { ChartCandlestickIcon } from "./chart-candlestick/index.ts";
+import { ChartGanttIcon } from "./chart-gantt/index.ts";
+import { ChartScatterIcon } from "./chart-scatter/index.ts";
 import { ChartSquareIcon } from "./chart-square/index.ts";
-import { ChatDotsIcon } from "./chat-dots/index.ts";
-import { ChatLineIcon } from "./chat-line/index.ts";
+import { ChartSquare2Icon } from "./chart-square-2/index.ts";
 import { ChatRoundIcon } from "./chat-round/index.ts";
 import { ChatRoundCallIcon } from "./chat-round-call/index.ts";
 import { ChatRoundCheckIcon } from "./chat-round-check/index.ts";
+import { ChatRoundCodeIcon } from "./chat-round-code/index.ts";
 import { ChatRoundDotsIcon } from "./chat-round-dots/index.ts";
 import { ChatRoundLikeIcon } from "./chat-round-like/index.ts";
 import { ChatRoundLineIcon } from "./chat-round-line/index.ts";
 import { ChatRoundMoneyIcon } from "./chat-round-money/index.ts";
+import { ChatRoundOffIcon } from "./chat-round-off/index.ts";
+import { ChatRoundPlusIcon } from "./chat-round-plus/index.ts";
+import { ChatRoundQuestionMarkIcon } from "./chat-round-question-mark/index.ts";
+import { ChatRoundQuoteIcon } from "./chat-round-quote/index.ts";
+import { ChatRoundReplayIcon } from "./chat-round-replay/index.ts";
 import { ChatRoundUnreadIcon } from "./chat-round-unread/index.ts";
 import { ChatRoundVideoIcon } from "./chat-round-video/index.ts";
+import { ChatRoundWarningIcon } from "./chat-round-warning/index.ts";
+import { ChatRoundXIcon } from "./chat-round-x/index.ts";
 import { ChatSquareIcon } from "./chat-square/index.ts";
-import { ChatSquare2Icon } from "./chat-square-2/index.ts";
 import { ChatSquareArrowIcon } from "./chat-square-arrow/index.ts";
 import { ChatSquareCallIcon } from "./chat-square-call/index.ts";
 import { ChatSquareCheckIcon } from "./chat-square-check/index.ts";
 import { ChatSquareCodeIcon } from "./chat-square-code/index.ts";
+import { ChatSquareDotsIcon } from "./chat-square-dots/index.ts";
 import { ChatSquareLikeIcon } from "./chat-square-like/index.ts";
-import { ChatUnreadIcon } from "./chat-unread/index.ts";
+import { ChatSquareLineIcon } from "./chat-square-line/index.ts";
+import { ChatSquareOffIcon } from "./chat-square-off/index.ts";
+import { ChatSquarePlusIcon } from "./chat-square-plus/index.ts";
+import { ChatSquareQuestionMarkIcon } from "./chat-square-question-mark/index.ts";
+import { ChatSquareQuoteIcon } from "./chat-square-quote/index.ts";
+import { ChatSquareReplayIcon } from "./chat-square-replay/index.ts";
+import { ChatSquareUnreadIcon } from "./chat-square-unread/index.ts";
+import { ChatSquareWarningIcon } from "./chat-square-warning/index.ts";
+import { ChatSquareXIcon } from "./chat-square-x/index.ts";
+import { CheckIcon } from "./check/index.ts";
 import { CheckCircleIcon } from "./check-circle/index.ts";
 import { CheckReadIcon } from "./check-read/index.ts";
 import { CheckSquareIcon } from "./check-square/index.ts";
+import { CheckerboardIcon } from "./checkerboard/index.ts";
 import { ChecklistIcon } from "./checklist/index.ts";
 import { ChecklistMinimalisticIcon } from "./checklist-minimalistic/index.ts";
 import { ChefHatIcon } from "./chef-hat/index.ts";
 import { ChefHatHeartIcon } from "./chef-hat-heart/index.ts";
 import { ChefHatMinimalisticIcon } from "./chef-hat-minimalistic/index.ts";
+import { ChevronFirstIcon } from "./chevron-first/index.ts";
+import { ChevronLastIcon } from "./chevron-last/index.ts";
+import { ChevronsDownUpIcon } from "./chevrons-down-up/index.ts";
+import { ChevronsLeftRightIcon } from "./chevrons-left-right/index.ts";
+import { ChevronsLeftRightEllipsisIcon } from "./chevrons-left-right-ellipsis/index.ts";
+import { ChevronsRightLeftIcon } from "./chevrons-right-left/index.ts";
+import { ChevronsUpDownIcon } from "./chevrons-up-down/index.ts";
+import { CircleIcon } from "./circle/index.ts";
 import { CircleBottomDownIcon } from "./circle-bottom-down/index.ts";
 import { CircleBottomUpIcon } from "./circle-bottom-up/index.ts";
+import { CircleDashedIcon } from "./circle-dashed/index.ts";
+import { CircleDotIcon } from "./circle-dot/index.ts";
+import { CircleDotDashedIcon } from "./circle-dot-dashed/index.ts";
 import { CircleTopDownIcon } from "./circle-top-down/index.ts";
 import { CircleTopUpIcon } from "./circle-top-up/index.ts";
 import { CityIcon } from "./city/index.ts";
@@ -249,14 +344,21 @@ import { ClapperboardOpenPlayIcon } from "./clapperboard-open-play/index.ts";
 import { ClapperboardPlayIcon } from "./clapperboard-play/index.ts";
 import { ClapperboardTextIcon } from "./clapperboard-text/index.ts";
 import { ClipboardIcon } from "./clipboard/index.ts";
-import { ClipboardAddIcon } from "./clipboard-add/index.ts";
 import { ClipboardCheckIcon } from "./clipboard-check/index.ts";
+import { ClipboardClockIcon } from "./clipboard-clock/index.ts";
+import { ClipboardCopyIcon } from "./clipboard-copy/index.ts";
 import { ClipboardHeartIcon } from "./clipboard-heart/index.ts";
 import { ClipboardListIcon } from "./clipboard-list/index.ts";
-import { ClipboardRemoveIcon } from "./clipboard-remove/index.ts";
+import { ClipboardMinusIcon } from "./clipboard-minus/index.ts";
+import { ClipboardPasteIcon } from "./clipboard-paste/index.ts";
+import { ClipboardPenIcon } from "./clipboard-pen/index.ts";
+import { ClipboardPlusIcon } from "./clipboard-plus/index.ts";
 import { ClipboardTextIcon } from "./clipboard-text/index.ts";
+import { ClipboardTypeIcon } from "./clipboard-type/index.ts";
+import { ClipboardXIcon } from "./clipboard-x/index.ts";
 import { ClockCircleIcon } from "./clock-circle/index.ts";
 import { ClockSquareIcon } from "./clock-square/index.ts";
+import { CloseIcon } from "./close/index.ts";
 import { CloseCircleIcon } from "./close-circle/index.ts";
 import { CloseSquareIcon } from "./close-square/index.ts";
 import { ClosetIcon } from "./closet/index.ts";
@@ -265,10 +367,10 @@ import { CloudIcon } from "./cloud/index.ts";
 import { CloudBoltIcon } from "./cloud-bolt/index.ts";
 import { CloudBoltMinimalisticIcon } from "./cloud-bolt-minimalistic/index.ts";
 import { CloudCheckIcon } from "./cloud-check/index.ts";
-import { CloudCrossIcon } from "./cloud-cross/index.ts";
+import { CloudCogIcon } from "./cloud-cog/index.ts";
 import { CloudDownloadIcon } from "./cloud-download/index.ts";
-import { CloudFileIcon } from "./cloud-file/index.ts";
 import { CloudMinusIcon } from "./cloud-minus/index.ts";
+import { CloudOffIcon } from "./cloud-off/index.ts";
 import { CloudPlusIcon } from "./cloud-plus/index.ts";
 import { CloudRainIcon } from "./cloud-rain/index.ts";
 import { CloudSnowfallIcon } from "./cloud-snowfall/index.ts";
@@ -277,18 +379,24 @@ import { CloudStorageIcon } from "./cloud-storage/index.ts";
 import { CloudStormIcon } from "./cloud-storm/index.ts";
 import { CloudSunIcon } from "./cloud-sun/index.ts";
 import { CloudSun2Icon } from "./cloud-sun-2/index.ts";
+import { CloudSyncIcon } from "./cloud-sync/index.ts";
 import { CloudUploadIcon } from "./cloud-upload/index.ts";
 import { CloudWaterdropIcon } from "./cloud-waterdrop/index.ts";
 import { CloudWaterdropsIcon } from "./cloud-waterdrops/index.ts";
+import { CloudXIcon } from "./cloud-x/index.ts";
 import { CloudsIcon } from "./clouds/index.ts";
 import { CloudyMoonIcon } from "./cloudy-moon/index.ts";
 import { CodeIcon } from "./code/index.ts";
 import { Code2Icon } from "./code-2/index.ts";
 import { CodeCircleIcon } from "./code-circle/index.ts";
-import { CodeFileIcon } from "./code-file/index.ts";
 import { CodeScanIcon } from "./code-scan/index.ts";
 import { CodeSquareIcon } from "./code-square/index.ts";
+import { CoinsIcon } from "./coins/index.ts";
 import { ColourTuningIcon } from "./colour-tuning/index.ts";
+import { Columns2Icon } from "./columns-2/index.ts";
+import { Columns3Icon } from "./columns-3/index.ts";
+import { Columns3CogIcon } from "./columns-3-cog/index.ts";
+import { Columns4Icon } from "./columns-4/index.ts";
 import { CommandIcon } from "./command/index.ts";
 import { CompassIcon } from "./compass/index.ts";
 import { CompassBigIcon } from "./compass-big/index.ts";
@@ -299,7 +407,14 @@ import { ConfettiIcon } from "./confetti/index.ts";
 import { ConfettiMinimalisticIcon } from "./confetti-minimalistic/index.ts";
 import { ConfoundedCircleIcon } from "./confounded-circle/index.ts";
 import { ConfoundedSquareIcon } from "./confounded-square/index.ts";
+import { ContainerIcon } from "./container/index.ts";
+import { ContrastIcon } from "./contrast/index.ts";
+import { CookieIcon } from "./cookie/index.ts";
 import { CopyIcon } from "./copy/index.ts";
+import { CopyCheckIcon } from "./copy-check/index.ts";
+import { CopyMinusIcon } from "./copy-minus/index.ts";
+import { CopyPlusIcon } from "./copy-plus/index.ts";
+import { CopyXIcon } from "./copy-x/index.ts";
 import { CopyrightIcon } from "./copyright/index.ts";
 import { CorkscrewIcon } from "./corkscrew/index.ts";
 import { CosmeticIcon } from "./cosmetic/index.ts";
@@ -308,6 +423,7 @@ import { CourseUpIcon } from "./course-up/index.ts";
 import { CpuIcon } from "./cpu/index.ts";
 import { CpuBoltIcon } from "./cpu-bolt/index.ts";
 import { CreativeCommonsIcon } from "./creative-commons/index.ts";
+import { CricketIcon } from "./cricket/index.ts";
 import { CropIcon } from "./crop/index.ts";
 import { CropMinimalisticIcon } from "./crop-minimalistic/index.ts";
 import { CrownIcon } from "./crown/index.ts";
@@ -321,23 +437,35 @@ import { CupMusicIcon } from "./cup-music/index.ts";
 import { CupPaperIcon } from "./cup-paper/index.ts";
 import { CupStarIcon } from "./cup-star/index.ts";
 import { CursorIcon } from "./cursor/index.ts";
+import { CursorClickIcon } from "./cursor-click/index.ts";
 import { CursorSquareIcon } from "./cursor-square/index.ts";
 import { DangerIcon } from "./danger/index.ts";
 import { DangerCircleIcon } from "./danger-circle/index.ts";
 import { DangerSquareIcon } from "./danger-square/index.ts";
 import { DangerTriangleIcon } from "./danger-triangle/index.ts";
 import { DatabaseIcon } from "./database/index.ts";
+import { DatabaseCheckIcon } from "./database-check/index.ts";
+import { DatabaseMinusIcon } from "./database-minus/index.ts";
+import { DatabasePlusIcon } from "./database-plus/index.ts";
+import { DatabaseSearchIcon } from "./database-search/index.ts";
+import { DatabaseXIcon } from "./database-x/index.ts";
 import { DeliveryIcon } from "./delivery/index.ts";
 import { DevicesIcon } from "./devices/index.ts";
 import { DiagramDownIcon } from "./diagram-down/index.ts";
 import { DiagramUpIcon } from "./diagram-up/index.ts";
 import { DialogIcon } from "./dialog/index.ts";
 import { Dialog2Icon } from "./dialog-2/index.ts";
+import { DiamondIcon } from "./diamond/index.ts";
+import { DiamondMinusIcon } from "./diamond-minus/index.ts";
+import { DiamondPlusIcon } from "./diamond-plus/index.ts";
+import { DiceIcon } from "./dice/index.ts";
 import { DiplomaIcon } from "./diploma/index.ts";
 import { DiplomaVerifiedIcon } from "./diploma-verified/index.ts";
 import { DisketteIcon } from "./diskette/index.ts";
 import { DislikeIcon } from "./dislike/index.ts";
 import { DisplayIcon } from "./display/index.ts";
+import { DistortIcon } from "./distort/index.ts";
+import { DivideIcon } from "./divide/index.ts";
 import { DnaIcon } from "./dna/index.ts";
 import { DocumentIcon } from "./document/index.ts";
 import { Document2Icon } from "./document-2/index.ts";
@@ -346,10 +474,12 @@ import { DocumentMedicineIcon } from "./document-medicine/index.ts";
 import { DocumentTextIcon } from "./document-text/index.ts";
 import { DocumentsIcon } from "./documents/index.ts";
 import { DocumentsMinimalisticIcon } from "./documents-minimalistic/index.ts";
+import { DogIcon } from "./dog/index.ts";
 import { DollarIcon } from "./dollar/index.ts";
 import { DollarMinimalisticIcon } from "./dollar-minimalistic/index.ts";
 import { DonutIcon } from "./donut/index.ts";
 import { DonutBittenIcon } from "./donut-bitten/index.ts";
+import { DoorClosedIcon } from "./door-closed/index.ts";
 import { DoubleAltArrowDownIcon } from "./double-alt-arrow-down/index.ts";
 import { DoubleAltArrowLeftIcon } from "./double-alt-arrow-left/index.ts";
 import { DoubleAltArrowRightIcon } from "./double-alt-arrow-right/index.ts";
@@ -371,14 +501,18 @@ import { DumbbellsIcon } from "./dumbbells/index.ts";
 import { Dumbbells2Icon } from "./dumbbells-2/index.ts";
 import { EarthIcon } from "./earth/index.ts";
 import { ElectricRefuelingIcon } from "./electric-refueling/index.ts";
+import { EllipseIcon } from "./ellipse/index.ts";
 import { EmojiFunnyCircleIcon } from "./emoji-funny-circle/index.ts";
 import { EmojiFunnySquareIcon } from "./emoji-funny-square/index.ts";
 import { EndCallIcon } from "./end-call/index.ts";
 import { EndCallRoundedIcon } from "./end-call-rounded/index.ts";
+import { EqualIcon } from "./equal/index.ts";
 import { EraserIcon } from "./eraser/index.ts";
 import { EraserCircleIcon } from "./eraser-circle/index.ts";
 import { EraserSquareIcon } from "./eraser-square/index.ts";
 import { EuroIcon } from "./euro/index.ts";
+import { ExclamationMarkIcon } from "./exclamation-mark/index.ts";
+import { ExcludeIcon } from "./exclude/index.ts";
 import { ExitIcon } from "./exit/index.ts";
 import { ExplicitIcon } from "./explicit/index.ts";
 import { ExportIcon } from "./export/index.ts";
@@ -386,77 +520,142 @@ import { ExpressionlessCircleIcon } from "./expressionless-circle/index.ts";
 import { ExpressionlessSquareIcon } from "./expressionless-square/index.ts";
 import { EyeIcon } from "./eye/index.ts";
 import { EyeClosedIcon } from "./eye-closed/index.ts";
+import { EyeOffIcon } from "./eye-off/index.ts";
 import { EyeScanIcon } from "./eye-scan/index.ts";
 import { FaceScanCircleIcon } from "./face-scan-circle/index.ts";
 import { FaceScanSquareIcon } from "./face-scan-square/index.ts";
 import { FacemaskCircleIcon } from "./facemask-circle/index.ts";
 import { FacemaskSquareIcon } from "./facemask-square/index.ts";
+import { FactoryIcon } from "./factory/index.ts";
+import { FeatherIcon } from "./feather/index.ts";
 import { FeedIcon } from "./feed/index.ts";
 import { FerrisWheelIcon } from "./ferris-wheel/index.ts";
 import { FigmaIcon } from "./figma/index.ts";
-import { FigmaFileIcon } from "./figma-file/index.ts";
 import { FileIcon } from "./file/index.ts";
+import { FileAudioIcon } from "./file-audio/index.ts";
+import { FileBadgeIcon } from "./file-badge/index.ts";
+import { FileBracesIcon } from "./file-braces/index.ts";
+import { FileChartIcon } from "./file-chart/index.ts";
+import { FileChart2Icon } from "./file-chart-2/index.ts";
 import { FileCheckIcon } from "./file-check/index.ts";
+import { FileClockIcon } from "./file-clock/index.ts";
+import { FileCloudIcon } from "./file-cloud/index.ts";
+import { FileCodeIcon } from "./file-code/index.ts";
+import { FileCogIcon } from "./file-cog/index.ts";
 import { FileCorruptedIcon } from "./file-corrupted/index.ts";
 import { FileDownloadIcon } from "./file-download/index.ts";
 import { FileFavoriteIcon } from "./file-favorite/index.ts";
+import { FileFigmaIcon } from "./file-figma/index.ts";
+import { FileImageIcon } from "./file-image/index.ts";
 import { FileLeftIcon } from "./file-left/index.ts";
-import { FileRemoveIcon } from "./file-remove/index.ts";
+import { FileLockIcon } from "./file-lock/index.ts";
+import { FileMinusIcon } from "./file-minus/index.ts";
+import { FilePenIcon } from "./file-pen/index.ts";
+import { FilePlayIcon } from "./file-play/index.ts";
+import { FilePlusIcon } from "./file-plus/index.ts";
+import { FileQuestionMarkIcon } from "./file-question-mark/index.ts";
 import { FileRightIcon } from "./file-right/index.ts";
+import { FileSearchIcon } from "./file-search/index.ts";
 import { FileSendIcon } from "./file-send/index.ts";
+import { FileSignalIcon } from "./file-signal/index.ts";
+import { FileSlidersIcon } from "./file-sliders/index.ts";
 import { FileSmileIcon } from "./file-smile/index.ts";
+import { FileSpreadsheetIcon } from "./file-spreadsheet/index.ts";
+import { FileStackIcon } from "./file-stack/index.ts";
+import { FileTerminalIcon } from "./file-terminal/index.ts";
 import { FileTextIcon } from "./file-text/index.ts";
+import { FileTypeIcon } from "./file-type/index.ts";
+import { FileUserIcon } from "./file-user/index.ts";
+import { FileVideoCameraIcon } from "./file-video-camera/index.ts";
+import { FileWarningIcon } from "./file-warning/index.ts";
+import { FileXIcon } from "./file-x/index.ts";
+import { FileZipIcon } from "./file-zip/index.ts";
 import { FilterIcon } from "./filter/index.ts";
+import { FilterXIcon } from "./filter-x/index.ts";
 import { FiltersIcon } from "./filters/index.ts";
+import { FingerprintIcon } from "./fingerprint/index.ts";
 import { FireIcon } from "./fire/index.ts";
 import { FireMinimalisticIcon } from "./fire-minimalistic/index.ts";
 import { FireSquareIcon } from "./fire-square/index.ts";
+import { FishIcon } from "./fish/index.ts";
+import { FishingRodIcon } from "./fishing-rod/index.ts";
 import { FlagIcon } from "./flag/index.ts";
 import { Flag2Icon } from "./flag-2/index.ts";
+import { FlagCheckeredIcon } from "./flag-checkered/index.ts";
+import { FlagOffIcon } from "./flag-off/index.ts";
 import { FlameIcon } from "./flame/index.ts";
 import { FlashDriveIcon } from "./flash-drive/index.ts";
 import { FlashlightIcon } from "./flashlight/index.ts";
+import { FlashlightOffIcon } from "./flashlight-off/index.ts";
 import { FlashlightOnIcon } from "./flashlight-on/index.ts";
+import { FlaskIcon } from "./flask/index.ts";
+import { FlatBrushIcon } from "./flat-brush/index.ts";
 import { FlipHorizontalIcon } from "./flip-horizontal/index.ts";
 import { FlipVerticalIcon } from "./flip-vertical/index.ts";
 import { FloorLampIcon } from "./floor-lamp/index.ts";
 import { FloorLampMinimalisticIcon } from "./floor-lamp-minimalistic/index.ts";
+import { FlowerIcon } from "./flower/index.ts";
 import { FogIcon } from "./fog/index.ts";
 import { FolderIcon } from "./folder/index.ts";
 import { Folder2Icon } from "./folder-2/index.ts";
 import { FolderCheckIcon } from "./folder-check/index.ts";
+import { FolderClockIcon } from "./folder-clock/index.ts";
 import { FolderCloudIcon } from "./folder-cloud/index.ts";
+import { FolderCodeIcon } from "./folder-code/index.ts";
+import { FolderCogIcon } from "./folder-cog/index.ts";
+import { FolderDotIcon } from "./folder-dot/index.ts";
+import { FolderDotOpenIcon } from "./folder-dot-open/index.ts";
+import { FolderDownIcon } from "./folder-down/index.ts";
 import { FolderErrorIcon } from "./folder-error/index.ts";
 import { FolderFavoriteBookmarkIcon } from "./folder-favorite-bookmark/index.ts";
 import { FolderFavoriteStarIcon } from "./folder-favorite-star/index.ts";
+import { FolderGitIcon } from "./folder-git/index.ts";
+import { FolderKanbanIcon } from "./folder-kanban/index.ts";
+import { FolderLockIcon } from "./folder-lock/index.ts";
+import { FolderMinusIcon } from "./folder-minus/index.ts";
 import { FolderOpenIcon } from "./folder-open/index.ts";
+import { FolderOutputIcon } from "./folder-output/index.ts";
 import { FolderPathConnectIcon } from "./folder-path-connect/index.ts";
+import { FolderPenIcon } from "./folder-pen/index.ts";
+import { FolderPlusIcon } from "./folder-plus/index.ts";
+import { FolderSearchIcon } from "./folder-search/index.ts";
 import { FolderSecurityIcon } from "./folder-security/index.ts";
+import { FolderSymlinkIcon } from "./folder-symlink/index.ts";
+import { FolderSyncIcon } from "./folder-sync/index.ts";
+import { FolderTreeIcon } from "./folder-tree/index.ts";
+import { FolderUpIcon } from "./folder-up/index.ts";
 import { FolderWithFilesIcon } from "./folder-with-files/index.ts";
+import { FolderXIcon } from "./folder-x/index.ts";
+import { FolderZipIcon } from "./folder-zip/index.ts";
+import { FoldersIcon } from "./folders/index.ts";
 import { FootballIcon } from "./football/index.ts";
+import { FootprintsIcon } from "./footprints/index.ts";
 import { ForbiddenIcon } from "./forbidden/index.ts";
 import { ForbiddenCircleIcon } from "./forbidden-circle/index.ts";
+import { ForkKnifeIcon } from "./fork-knife/index.ts";
 import { ForwardIcon } from "./forward/index.ts";
 import { Forward2Icon } from "./forward-2/index.ts";
 import { ForwardRightIcon } from "./forward-right/index.ts";
 import { FourKIcon } from "./four-k/index.ts";
+import { FrameIcon } from "./frame/index.ts";
 import { FridgeIcon } from "./fridge/index.ts";
 import { FuelIcon } from "./fuel/index.ts";
 import { FullScreenIcon } from "./full-screen/index.ts";
 import { FullScreenCircleIcon } from "./full-screen-circle/index.ts";
 import { FullScreenSquareIcon } from "./full-screen-square/index.ts";
 import { GalleryIcon } from "./gallery/index.ts";
-import { GalleryAddIcon } from "./gallery-add/index.ts";
 import { GalleryCheckIcon } from "./gallery-check/index.ts";
 import { GalleryCircleIcon } from "./gallery-circle/index.ts";
 import { GalleryDownloadIcon } from "./gallery-download/index.ts";
 import { GalleryEditIcon } from "./gallery-edit/index.ts";
 import { GalleryFavoriteIcon } from "./gallery-favorite/index.ts";
 import { GalleryMinimalisticIcon } from "./gallery-minimalistic/index.ts";
-import { GalleryRemoveIcon } from "./gallery-remove/index.ts";
+import { GalleryOffIcon } from "./gallery-off/index.ts";
+import { GalleryPlusIcon } from "./gallery-plus/index.ts";
 import { GalleryRoundIcon } from "./gallery-round/index.ts";
 import { GallerySendIcon } from "./gallery-send/index.ts";
 import { GalleryWideIcon } from "./gallery-wide/index.ts";
+import { GalleryXIcon } from "./gallery-x/index.ts";
 import { GameboyIcon } from "./gameboy/index.ts";
 import { GamepadIcon } from "./gamepad/index.ts";
 import { GamepadChargeIcon } from "./gamepad-charge/index.ts";
@@ -465,21 +664,47 @@ import { GamepadNoChargeIcon } from "./gamepad-no-charge/index.ts";
 import { GamepadOldIcon } from "./gamepad-old/index.ts";
 import { GarageIcon } from "./garage/index.ts";
 import { GasStationIcon } from "./gas-station/index.ts";
+import { GavelIcon } from "./gavel/index.ts";
 import { GhostIcon } from "./ghost/index.ts";
 import { GhostSmileIcon } from "./ghost-smile/index.ts";
 import { GiftIcon } from "./gift/index.ts";
+import { GitBranchIcon } from "./git-branch/index.ts";
+import { GitBranchMinusIcon } from "./git-branch-minus/index.ts";
+import { GitBranchPlusIcon } from "./git-branch-plus/index.ts";
+import { GitCommitIcon } from "./git-commit/index.ts";
+import { GitDiffIcon } from "./git-diff/index.ts";
+import { GitForkIcon } from "./git-fork/index.ts";
+import { GitGraphIcon } from "./git-graph/index.ts";
+import { GitMergeIcon } from "./git-merge/index.ts";
+import { GitPullRequestIcon } from "./git-pull-request/index.ts";
 import { GlassesIcon } from "./glasses/index.ts";
 import { GlobalIcon } from "./global/index.ts";
 import { GlobeIcon } from "./globe/index.ts";
+import { GlobeCheckIcon } from "./globe-check/index.ts";
+import { GlobeLockIcon } from "./globe-lock/index.ts";
+import { GlobeOffIcon } from "./globe-off/index.ts";
+import { GlobeXIcon } from "./globe-x/index.ts";
 import { GolfIcon } from "./golf/index.ts";
 import { GpsIcon } from "./gps/index.ts";
+import { GradientIcon } from "./gradient/index.ts";
 import { GraphIcon } from "./graph/index.ts";
 import { GraphDownIcon } from "./graph-down/index.ts";
 import { GraphDownNewIcon } from "./graph-down-new/index.ts";
 import { GraphNewIcon } from "./graph-new/index.ts";
 import { GraphNewUpIcon } from "./graph-new-up/index.ts";
 import { GraphUpIcon } from "./graph-up/index.ts";
+import { Grid2x2Icon } from "./grid-2x2/index.ts";
+import { Grid2x2CheckIcon } from "./grid-2x2-check/index.ts";
+import { Grid2x2PlusIcon } from "./grid-2x2-plus/index.ts";
+import { Grid2x2XIcon } from "./grid-2x2-x/index.ts";
+import { Grid3x2Icon } from "./grid-3x2/index.ts";
+import { Grid3x3Icon } from "./grid-3x3/index.ts";
+import { GripIcon } from "./grip/index.ts";
+import { GripHorizontalIcon } from "./grip-horizontal/index.ts";
+import { GripVerticalIcon } from "./grip-vertical/index.ts";
 import { HamburgerMenuIcon } from "./hamburger-menu/index.ts";
+import { HandIcon } from "./hand/index.ts";
+import { HandGrabIcon } from "./hand-grab/index.ts";
 import { HandHeartIcon } from "./hand-heart/index.ts";
 import { HandMoneyIcon } from "./hand-money/index.ts";
 import { HandPillsIcon } from "./hand-pills/index.ts";
@@ -500,26 +725,31 @@ import { HeartIcon } from "./heart/index.ts";
 import { HeartAngleIcon } from "./heart-angle/index.ts";
 import { HeartCrackIcon } from "./heart-crack/index.ts";
 import { HeartLockIcon } from "./heart-lock/index.ts";
+import { HeartMinusIcon } from "./heart-minus/index.ts";
+import { HeartOffIcon } from "./heart-off/index.ts";
 import { HeartPulseIcon } from "./heart-pulse/index.ts";
 import { HeartPulse2Icon } from "./heart-pulse-2/index.ts";
 import { HeartShineIcon } from "./heart-shine/index.ts";
 import { HeartUnlockIcon } from "./heart-unlock/index.ts";
+import { HeartXIcon } from "./heart-x/index.ts";
 import { HeartsIcon } from "./hearts/index.ts";
 import { HelpIcon } from "./help/index.ts";
 import { HighDefinitionIcon } from "./high-definition/index.ts";
 import { HighQualityIcon } from "./high-quality/index.ts";
+import { HighlighterIcon } from "./highlighter/index.ts";
 import { HikingIcon } from "./hiking/index.ts";
 import { HikingMinimalisticIcon } from "./hiking-minimalistic/index.ts";
 import { HikingRoundIcon } from "./hiking-round/index.ts";
 import { HistoryIcon } from "./history/index.ts";
 import { History2Icon } from "./history-2/index.ts";
 import { History3Icon } from "./history-3/index.ts";
+import { HockeyIcon } from "./hockey/index.ts";
 import { HomeIcon } from "./home/index.ts";
 import { Home2Icon } from "./home-2/index.ts";
-import { HomeAddIcon } from "./home-add/index.ts";
 import { HomeAddAngleIcon } from "./home-add-angle/index.ts";
 import { HomeAngleIcon } from "./home-angle/index.ts";
 import { HomeAngle2Icon } from "./home-angle-2/index.ts";
+import { HomePlusIcon } from "./home-plus/index.ts";
 import { HomeSmileIcon } from "./home-smile/index.ts";
 import { HomeSmileAngleIcon } from "./home-smile-angle/index.ts";
 import { HomeWiFiIcon } from "./home-wi-fi/index.ts";
@@ -529,6 +759,7 @@ import { HourglassIcon } from "./hourglass/index.ts";
 import { HourglassLineIcon } from "./hourglass-line/index.ts";
 import { HouseIcon } from "./house/index.ts";
 import { IPhoneIcon } from "./i-phone/index.ts";
+import { IceCreamConeIcon } from "./ice-cream-cone/index.ts";
 import { ImportIcon } from "./import/index.ts";
 import { InboxIcon } from "./inbox/index.ts";
 import { InboxArchiveIcon } from "./inbox-archive/index.ts";
@@ -542,8 +773,16 @@ import { IncomingCallRoundedIcon } from "./incoming-call-rounded/index.ts";
 import { InfiniteIcon } from "./infinite/index.ts";
 import { InfoCircleIcon } from "./info-circle/index.ts";
 import { InfoSquareIcon } from "./info-square/index.ts";
+import { IntersectIcon } from "./intersect/index.ts";
+import { IntersectMinimalisticIcon } from "./intersect-minimalistic/index.ts";
 import { JarOfPillsIcon } from "./jar-of-pills/index.ts";
 import { JarOfPills2Icon } from "./jar-of-pills-2/index.ts";
+import { JumpRopeIcon } from "./jump-rope/index.ts";
+import { JusticeScaleIcon } from "./justice-scale/index.ts";
+import { KanbanIcon } from "./kanban/index.ts";
+import { KanbanSquareIcon } from "./kanban-square/index.ts";
+import { KayakIcon } from "./kayak/index.ts";
+import { KettlebellIcon } from "./kettlebell/index.ts";
 import { KeyIcon } from "./key/index.ts";
 import { KeyMinimalisticIcon } from "./key-minimalistic/index.ts";
 import { KeyMinimalistic2Icon } from "./key-minimalistic-2/index.ts";
@@ -553,6 +792,7 @@ import { KeyMinimalisticSquare3Icon } from "./key-minimalistic-square-3/index.ts
 import { KeySquareIcon } from "./key-square/index.ts";
 import { KeySquare2Icon } from "./key-square-2/index.ts";
 import { KeyboardIcon } from "./keyboard/index.ts";
+import { KeyboardOffIcon } from "./keyboard-off/index.ts";
 import { KickScooterIcon } from "./kick-scooter/index.ts";
 import { LadleIcon } from "./ladle/index.ts";
 import { LampIcon } from "./lamp/index.ts";
@@ -560,8 +800,16 @@ import { LaptopIcon } from "./laptop/index.ts";
 import { Laptop2Icon } from "./laptop-2/index.ts";
 import { Laptop3Icon } from "./laptop-3/index.ts";
 import { LaptopMinimalisticIcon } from "./laptop-minimalistic/index.ts";
+import { LayerArrowDownIcon } from "./layer-arrow-down/index.ts";
+import { LayerArrowUpIcon } from "./layer-arrow-up/index.ts";
 import { LayersIcon } from "./layers/index.ts";
+import { LayersArrowDownIcon } from "./layers-arrow-down/index.ts";
+import { LayersArrowUpIcon } from "./layers-arrow-up/index.ts";
 import { LayersMinimalisticIcon } from "./layers-minimalistic/index.ts";
+import { LayersMinusIcon } from "./layers-minus/index.ts";
+import { LayersPlusIcon } from "./layers-plus/index.ts";
+import { LayoutFreeformIcon } from "./layout-freeform/index.ts";
+import { LayoutListIcon } from "./layout-list/index.ts";
 import { LeafIcon } from "./leaf/index.ts";
 import { LetterIcon } from "./letter/index.ts";
 import { LetterOpenedIcon } from "./letter-opened/index.ts";
@@ -570,6 +818,7 @@ import { LibraryIcon } from "./library/index.ts";
 import { LightbulbIcon } from "./lightbulb/index.ts";
 import { LightbulbBoltIcon } from "./lightbulb-bolt/index.ts";
 import { LightbulbMinimalisticIcon } from "./lightbulb-minimalistic/index.ts";
+import { LightbulbOffIcon } from "./lightbulb-off/index.ts";
 import { LightningIcon } from "./lightning/index.ts";
 import { LikeIcon } from "./like/index.ts";
 import { LinkIcon } from "./link/index.ts";
@@ -586,15 +835,28 @@ import { ListArrowUpIcon } from "./list-arrow-up/index.ts";
 import { ListArrowUpMinimalisticIcon } from "./list-arrow-up-minimalistic/index.ts";
 import { ListCheckIcon } from "./list-check/index.ts";
 import { ListCheckMinimalisticIcon } from "./list-check-minimalistic/index.ts";
-import { ListCrossIcon } from "./list-cross/index.ts";
+import { ListCollapseIcon } from "./list-collapse/index.ts";
+import { ListCollapseMinimalisticIcon } from "./list-collapse-minimalistic/index.ts";
 import { ListCrossMinimalisticIcon } from "./list-cross-minimalistic/index.ts";
 import { ListDownIcon } from "./list-down/index.ts";
 import { ListDownMinimalisticIcon } from "./list-down-minimalistic/index.ts";
 import { ListHeartIcon } from "./list-heart/index.ts";
 import { ListHeartMinimalisticIcon } from "./list-heart-minimalistic/index.ts";
+import { ListIndentDecreaseIcon } from "./list-indent-decrease/index.ts";
+import { ListIndentIncreaseIcon } from "./list-indent-increase/index.ts";
+import { ListMinusIcon } from "./list-minus/index.ts";
+import { ListMinusMinimalisticIcon } from "./list-minus-minimalistic/index.ts";
+import { ListOrderedIcon } from "./list-ordered/index.ts";
+import { ListOrderedMinimalisticIcon } from "./list-ordered-minimalistic/index.ts";
+import { ListPlusIcon } from "./list-plus/index.ts";
+import { ListPlusMinimalisticIcon } from "./list-plus-minimalistic/index.ts";
+import { ListUnorderedIcon } from "./list-unordered/index.ts";
+import { ListUnorderedMinimalisticIcon } from "./list-unordered-minimalistic/index.ts";
 import { ListUpIcon } from "./list-up/index.ts";
 import { ListUpMinimalisticIcon } from "./list-up-minimalistic/index.ts";
 import { ListVerticalIcon } from "./list-vertical/index.ts";
+import { ListXIcon } from "./list-x/index.ts";
+import { LoaderIcon } from "./loader/index.ts";
 import { LockIcon } from "./lock/index.ts";
 import { LockKeyholeIcon } from "./lock-keyhole/index.ts";
 import { LockKeyholeMinimalisticIcon } from "./lock-keyhole-minimalistic/index.ts";
@@ -616,6 +878,9 @@ import { MagnetIcon } from "./magnet/index.ts";
 import { MagnetWaveIcon } from "./magnet-wave/index.ts";
 import { MagnifierIcon } from "./magnifier/index.ts";
 import { MagnifierBugIcon } from "./magnifier-bug/index.ts";
+import { MagnifierCheckIcon } from "./magnifier-check/index.ts";
+import { MagnifierSlashIcon } from "./magnifier-slash/index.ts";
+import { MagnifierXIcon } from "./magnifier-x/index.ts";
 import { MagnifierZoomInIcon } from "./magnifier-zoom-in/index.ts";
 import { MagnifierZoomOutIcon } from "./magnifier-zoom-out/index.ts";
 import { MailboxIcon } from "./mailbox/index.ts";
@@ -625,11 +890,14 @@ import { MapArrowLeftIcon } from "./map-arrow-left/index.ts";
 import { MapArrowRightIcon } from "./map-arrow-right/index.ts";
 import { MapArrowSquareIcon } from "./map-arrow-square/index.ts";
 import { MapArrowUpIcon } from "./map-arrow-up/index.ts";
+import { MapMinusIcon } from "./map-minus/index.ts";
+import { MapPlusIcon } from "./map-plus/index.ts";
 import { MapPointIcon } from "./map-point/index.ts";
-import { MapPointAddIcon } from "./map-point-add/index.ts";
 import { MapPointFavoriteIcon } from "./map-point-favorite/index.ts";
 import { MapPointHospitalIcon } from "./map-point-hospital/index.ts";
-import { MapPointRemoveIcon } from "./map-point-remove/index.ts";
+import { MapPointMinusIcon } from "./map-point-minus/index.ts";
+import { MapPointOffIcon } from "./map-point-off/index.ts";
+import { MapPointPlusIcon } from "./map-point-plus/index.ts";
 import { MapPointRotateIcon } from "./map-point-rotate/index.ts";
 import { MapPointSchoolIcon } from "./map-point-school/index.ts";
 import { MapPointSearchIcon } from "./map-point-search/index.ts";
@@ -651,18 +919,29 @@ import { MedalStarSquareIcon } from "./medal-star-square/index.ts";
 import { MedicalKitIcon } from "./medical-kit/index.ts";
 import { MeditationIcon } from "./meditation/index.ts";
 import { MeditationRoundIcon } from "./meditation-round/index.ts";
+import { MegaphoneIcon } from "./megaphone/index.ts";
+import { MegaphoneOffIcon } from "./megaphone-off/index.ts";
 import { MenIcon } from "./men/index.ts";
 import { MentionCircleIcon } from "./mention-circle/index.ts";
 import { MentionSquareIcon } from "./mention-square/index.ts";
 import { MenuDotsIcon } from "./menu-dots/index.ts";
 import { MenuDotsCircleIcon } from "./menu-dots-circle/index.ts";
 import { MenuDotsSquareIcon } from "./menu-dots-square/index.ts";
+import { MenuDotsVerticalIcon } from "./menu-dots-vertical/index.ts";
 import { MicrophoneIcon } from "./microphone/index.ts";
 import { Microphone2Icon } from "./microphone-2/index.ts";
+import { Microphone2OffIcon } from "./microphone-2-off/index.ts";
 import { Microphone3Icon } from "./microphone-3/index.ts";
+import { Microphone3OffIcon } from "./microphone-3-off/index.ts";
 import { MicrophoneLargeIcon } from "./microphone-large/index.ts";
+import { MicrophoneLargeOffIcon } from "./microphone-large-off/index.ts";
+import { MicrophoneOffIcon } from "./microphone-off/index.ts";
+import { MicroscopeIcon } from "./microscope/index.ts";
 import { MinimalisticMagnifierIcon } from "./minimalistic-magnifier/index.ts";
 import { MinimalisticMagnifierBugIcon } from "./minimalistic-magnifier-bug/index.ts";
+import { MinimalisticMagnifierCheckIcon } from "./minimalistic-magnifier-check/index.ts";
+import { MinimalisticMagnifierSlashIcon } from "./minimalistic-magnifier-slash/index.ts";
+import { MinimalisticMagnifierXIcon } from "./minimalistic-magnifier-x/index.ts";
 import { MinimalisticMagnifierZoomInIcon } from "./minimalistic-magnifier-zoom-in/index.ts";
 import { MinimalisticMagnifierZoomOutIcon } from "./minimalistic-magnifier-zoom-out/index.ts";
 import { MinimizeIcon } from "./minimize/index.ts";
@@ -670,6 +949,7 @@ import { MinimizeSquareIcon } from "./minimize-square/index.ts";
 import { MinimizeSquare2Icon } from "./minimize-square-2/index.ts";
 import { MinimizeSquare3Icon } from "./minimize-square-3/index.ts";
 import { MinimizeSquareMinimalisticIcon } from "./minimize-square-minimalistic/index.ts";
+import { MinusIcon } from "./minus/index.ts";
 import { MinusCircleIcon } from "./minus-circle/index.ts";
 import { MinusSquareIcon } from "./minus-square/index.ts";
 import { MirrorIcon } from "./mirror/index.ts";
@@ -680,15 +960,27 @@ import { MoneyBagIcon } from "./money-bag/index.ts";
 import { MoneyRollIcon } from "./money-roll/index.ts";
 import { MonitorIcon } from "./monitor/index.ts";
 import { MonitorCameraIcon } from "./monitor-camera/index.ts";
+import { MonitorCheckIcon } from "./monitor-check/index.ts";
+import { MonitorCogIcon } from "./monitor-cog/index.ts";
+import { MonitorOffIcon } from "./monitor-off/index.ts";
 import { MonitorSmartphoneIcon } from "./monitor-smartphone/index.ts";
+import { MonitorXIcon } from "./monitor-x/index.ts";
 import { MoonIcon } from "./moon/index.ts";
 import { MoonFogIcon } from "./moon-fog/index.ts";
 import { MoonSleepIcon } from "./moon-sleep/index.ts";
 import { MoonStarsIcon } from "./moon-stars/index.ts";
+import { MountainsIcon } from "./mountains/index.ts";
 import { MouseIcon } from "./mouse/index.ts";
 import { MouseCircleIcon } from "./mouse-circle/index.ts";
 import { MouseMinimalisticIcon } from "./mouse-minimalistic/index.ts";
+import { MouseOffIcon } from "./mouse-off/index.ts";
+import { MoveIcon } from "./move/index.ts";
+import { Move3dIcon } from "./move-3d/index.ts";
+import { MoveCircleIcon } from "./move-circle/index.ts";
+import { MoveHorizontalIcon } from "./move-horizontal/index.ts";
+import { MoveSquareIcon } from "./move-square/index.ts";
 import { MoveToFolderIcon } from "./move-to-folder/index.ts";
+import { MoveVerticalIcon } from "./move-vertical/index.ts";
 import { MugIcon } from "./mug/index.ts";
 import { MultipleForwardLeftIcon } from "./multiple-forward-left/index.ts";
 import { MultipleForwardRightIcon } from "./multiple-forward-right/index.ts";
@@ -702,6 +994,7 @@ import { MusicNoteSliderIcon } from "./music-note-slider/index.ts";
 import { MusicNoteSlider2Icon } from "./music-note-slider-2/index.ts";
 import { MusicNotesIcon } from "./music-notes/index.ts";
 import { MutedIcon } from "./muted/index.ts";
+import { NoiseSquareIcon } from "./noise-square/index.ts";
 import { NotebookIcon } from "./notebook/index.ts";
 import { Notebook2Icon } from "./notebook-2/index.ts";
 import { NotebookBookmarkIcon } from "./notebook-bookmark/index.ts";
@@ -709,26 +1002,49 @@ import { NotebookMinimalisticIcon } from "./notebook-minimalistic/index.ts";
 import { NotebookSquareIcon } from "./notebook-square/index.ts";
 import { NotesIcon } from "./notes/index.ts";
 import { NotesMinimalisticIcon } from "./notes-minimalistic/index.ts";
-import { NotificationLinesRemoveIcon } from "./notification-lines-remove/index.ts";
-import { NotificationRemoveIcon } from "./notification-remove/index.ts";
+import { NotificationLinesXIcon } from "./notification-lines-x/index.ts";
 import { NotificationUnreadIcon } from "./notification-unread/index.ts";
 import { NotificationUnreadLinesIcon } from "./notification-unread-lines/index.ts";
+import { NotificationXIcon } from "./notification-x/index.ts";
 import { ObjectScanIcon } from "./object-scan/index.ts";
+import { OpacityIcon } from "./opacity/index.ts";
 import { OutgoingCallIcon } from "./outgoing-call/index.ts";
 import { OutgoingCallRoundedIcon } from "./outgoing-call-rounded/index.ts";
 import { OvenMittsIcon } from "./oven-mitts/index.ts";
 import { OvenMittsMinimalisticIcon } from "./oven-mitts-minimalistic/index.ts";
+import { OwlIcon } from "./owl/index.ts";
+import { PaintBrushIcon } from "./paint-brush/index.ts";
+import { PaintBucketIcon } from "./paint-bucket/index.ts";
 import { PaintRollerIcon } from "./paint-roller/index.ts";
 import { PaletteIcon } from "./palette/index.ts";
 import { Palette2Icon } from "./palette-2/index.ts";
 import { PaletteRoundIcon } from "./palette-round/index.ts";
+import { PanelBottomIcon } from "./panel-bottom/index.ts";
+import { PanelBottomCloseIcon } from "./panel-bottom-close/index.ts";
+import { PanelBottomOpenIcon } from "./panel-bottom-open/index.ts";
+import { PanelLeftIcon } from "./panel-left/index.ts";
+import { PanelLeftCloseIcon } from "./panel-left-close/index.ts";
+import { PanelLeftOpenIcon } from "./panel-left-open/index.ts";
+import { PanelRightIcon } from "./panel-right/index.ts";
+import { PanelRightCloseIcon } from "./panel-right-close/index.ts";
+import { PanelRightOpenIcon } from "./panel-right-open/index.ts";
+import { PanelTextRightIcon } from "./panel-text-right/index.ts";
+import { PanelTopIcon } from "./panel-top/index.ts";
+import { PanelTopCloseIcon } from "./panel-top-close/index.ts";
+import { PanelTopOpenIcon } from "./panel-top-open/index.ts";
+import { PanelsBottomLeftIcon } from "./panels-bottom-left/index.ts";
+import { PanelsBottomRightIcon } from "./panels-bottom-right/index.ts";
+import { PanelsTopLeftIcon } from "./panels-top-left/index.ts";
+import { PanelsTopRightIcon } from "./panels-top-right/index.ts";
 import { PanoramaIcon } from "./panorama/index.ts";
 import { PaperBinIcon } from "./paper-bin/index.ts";
 import { PaperclipIcon } from "./paperclip/index.ts";
 import { Paperclip2Icon } from "./paperclip-2/index.ts";
 import { PaperclipRoundedIcon } from "./paperclip-rounded/index.ts";
 import { PaperclipRounded2Icon } from "./paperclip-rounded-2/index.ts";
+import { ParagraphIcon } from "./paragraph/index.ts";
 import { ParagraphSpacingIcon } from "./paragraph-spacing/index.ts";
+import { ParenthesesIcon } from "./parentheses/index.ts";
 import { PassportIcon } from "./passport/index.ts";
 import { PassportMinimalisticIcon } from "./passport-minimalistic/index.ts";
 import { PasswordIcon } from "./password/index.ts";
@@ -737,11 +1053,15 @@ import { PasswordMinimalisticInputIcon } from "./password-minimalistic-input/ind
 import { PauseIcon } from "./pause/index.ts";
 import { PauseCircleIcon } from "./pause-circle/index.ts";
 import { PawIcon } from "./paw/index.ts";
+import { PawPrintIcon } from "./paw-print/index.ts";
 import { PenIcon } from "./pen/index.ts";
 import { Pen2Icon } from "./pen-2/index.ts";
 import { PenNewRoundIcon } from "./pen-new-round/index.ts";
 import { PenNewSquareIcon } from "./pen-new-square/index.ts";
+import { PenOffIcon } from "./pen-off/index.ts";
+import { PenToolIcon } from "./pen-tool/index.ts";
 import { PeopleNearbyIcon } from "./people-nearby/index.ts";
+import { PercentIcon } from "./percent/index.ts";
 import { PerfumeIcon } from "./perfume/index.ts";
 import { PhoneIcon } from "./phone/index.ts";
 import { PhoneCallingIcon } from "./phone-calling/index.ts";
@@ -750,6 +1070,7 @@ import { PhoneRoundedIcon } from "./phone-rounded/index.ts";
 import { PieChartIcon } from "./pie-chart/index.ts";
 import { PieChart2Icon } from "./pie-chart-2/index.ts";
 import { PieChart3Icon } from "./pie-chart-3/index.ts";
+import { PiggyBankIcon } from "./piggy-bank/index.ts";
 import { PillIcon } from "./pill/index.ts";
 import { PillsIcon } from "./pills/index.ts";
 import { Pills2Icon } from "./pills-2/index.ts";
@@ -757,9 +1078,12 @@ import { Pills3Icon } from "./pills-3/index.ts";
 import { PinIcon } from "./pin/index.ts";
 import { PinCircleIcon } from "./pin-circle/index.ts";
 import { PinListIcon } from "./pin-list/index.ts";
+import { PinOffIcon } from "./pin-off/index.ts";
+import { PingPongIcon } from "./ping-pong/index.ts";
 import { PipIcon } from "./pip/index.ts";
 import { Pip2Icon } from "./pip-2/index.ts";
 import { PipetteIcon } from "./pipette/index.ts";
+import { PizzaIcon } from "./pizza/index.ts";
 import { PlaneIcon } from "./plane/index.ts";
 import { Plane2Icon } from "./plane-2/index.ts";
 import { Plane3Icon } from "./plane-3/index.ts";
@@ -777,6 +1101,7 @@ import { Playlist2Icon } from "./playlist-2/index.ts";
 import { PlaylistMinimalisticIcon } from "./playlist-minimalistic/index.ts";
 import { PlaylistMinimalistic2Icon } from "./playlist-minimalistic-2/index.ts";
 import { PlaylistMinimalistic3Icon } from "./playlist-minimalistic-3/index.ts";
+import { PlugIcon } from "./plug/index.ts";
 import { PlugCircleIcon } from "./plug-circle/index.ts";
 import { PlusMinusIcon } from "./plus-minus/index.ts";
 import { PodcastIcon } from "./podcast/index.ts";
@@ -784,27 +1109,37 @@ import { PointOnMapIcon } from "./point-on-map/index.ts";
 import { PointOnMapPerspectiveIcon } from "./point-on-map-perspective/index.ts";
 import { PostsCarouselHorizontalIcon } from "./posts-carousel-horizontal/index.ts";
 import { PostsCarouselVerticalIcon } from "./posts-carousel-vertical/index.ts";
+import { PoundIcon } from "./pound/index.ts";
 import { PowerIcon } from "./power/index.ts";
 import { PresentationGraphIcon } from "./presentation-graph/index.ts";
 import { PrinterIcon } from "./printer/index.ts";
 import { Printer2Icon } from "./printer-2/index.ts";
+import { PrinterCheckIcon } from "./printer-check/index.ts";
 import { PrinterMinimalisticIcon } from "./printer-minimalistic/index.ts";
+import { PrinterXIcon } from "./printer-x/index.ts";
 import { ProgrammingIcon } from "./programming/index.ts";
 import { ProjectorIcon } from "./projector/index.ts";
 import { PulseIcon } from "./pulse/index.ts";
 import { Pulse2Icon } from "./pulse-2/index.ts";
+import { PuzzleIcon } from "./puzzle/index.ts";
 import { QrCodeIcon } from "./qr-code/index.ts";
 import { QuestionCircleIcon } from "./question-circle/index.ts";
+import { QuestionMarkIcon } from "./question-mark/index.ts";
 import { QuestionSquareIcon } from "./question-square/index.ts";
 import { QuitFullScreenIcon } from "./quit-full-screen/index.ts";
 import { QuitFullScreenCircleIcon } from "./quit-full-screen-circle/index.ts";
 import { QuitFullScreenSquareIcon } from "./quit-full-screen-square/index.ts";
 import { QuitPipIcon } from "./quit-pip/index.ts";
+import { QuoteIcon } from "./quote/index.ts";
+import { QuoteCircleIcon } from "./quote-circle/index.ts";
+import { QuoteSquareIcon } from "./quote-square/index.ts";
+import { RabbitIcon } from "./rabbit/index.ts";
 import { RadarIcon } from "./radar/index.ts";
 import { Radar2Icon } from "./radar-2/index.ts";
 import { RadialBlurIcon } from "./radial-blur/index.ts";
 import { RadioIcon } from "./radio/index.ts";
 import { RadioMinimalisticIcon } from "./radio-minimalistic/index.ts";
+import { RadioOffIcon } from "./radio-off/index.ts";
 import { RankingIcon } from "./ranking/index.ts";
 import { ReceiveSquareIcon } from "./receive-square/index.ts";
 import { ReceiveTwiceSquareIcon } from "./receive-twice-square/index.ts";
@@ -813,10 +1148,12 @@ import { RecordAudioCircleIcon } from "./record-audio-circle/index.ts";
 import { RecordCircleIcon } from "./record-circle/index.ts";
 import { RecordMinimalisticIcon } from "./record-minimalistic/index.ts";
 import { RecordSquareIcon } from "./record-square/index.ts";
+import { RectangleIcon } from "./rectangle/index.ts";
 import { ReelIcon } from "./reel/index.ts";
 import { Reel2Icon } from "./reel-2/index.ts";
 import { RefreshIcon } from "./refresh/index.ts";
 import { RefreshCircleIcon } from "./refresh-circle/index.ts";
+import { RefreshOffIcon } from "./refresh-off/index.ts";
 import { RefreshSquareIcon } from "./refresh-square/index.ts";
 import { RemoteControllerIcon } from "./remote-controller/index.ts";
 import { RemoteController2Icon } from "./remote-controller-2/index.ts";
@@ -825,18 +1162,24 @@ import { RemoveFolderIcon } from "./remove-folder/index.ts";
 import { ReorderIcon } from "./reorder/index.ts";
 import { Reorder2Icon } from "./reorder-2/index.ts";
 import { RepeatIcon } from "./repeat/index.ts";
+import { RepeatOffIcon } from "./repeat-off/index.ts";
 import { RepeatOneIcon } from "./repeat-one/index.ts";
 import { RepeatOneMinimalisticIcon } from "./repeat-one-minimalistic/index.ts";
 import { ReplyIcon } from "./reply/index.ts";
 import { Reply2Icon } from "./reply-2/index.ts";
 import { RestartIcon } from "./restart/index.ts";
 import { RestartCircleIcon } from "./restart-circle/index.ts";
+import { RestartOffIcon } from "./restart-off/index.ts";
 import { RestartSquareIcon } from "./restart-square/index.ts";
 import { RevoteIcon } from "./revote/index.ts";
 import { Rewind10SecondsBackIcon } from "./rewind-10-seconds-back/index.ts";
 import { Rewind10SecondsForwardIcon } from "./rewind-10-seconds-forward/index.ts";
 import { Rewind15SecondsBackIcon } from "./rewind-15-seconds-back/index.ts";
 import { Rewind15SecondsForwardIcon } from "./rewind-15-seconds-forward/index.ts";
+import { Rewind20SecondsBackIcon } from "./rewind-20-seconds-back/index.ts";
+import { Rewind20SecondsForwardIcon } from "./rewind-20-seconds-forward/index.ts";
+import { Rewind30SecondsBackIcon } from "./rewind-30-seconds-back/index.ts";
+import { Rewind30SecondsForwardIcon } from "./rewind-30-seconds-forward/index.ts";
 import { Rewind5SecondsBackIcon } from "./rewind-5-seconds-back/index.ts";
 import { Rewind5SecondsForwardIcon } from "./rewind-5-seconds-forward/index.ts";
 import { RewindBackIcon } from "./rewind-back/index.ts";
@@ -846,6 +1189,10 @@ import { RewindForwardCircleIcon } from "./rewind-forward-circle/index.ts";
 import { RocketIcon } from "./rocket/index.ts";
 import { Rocket2Icon } from "./rocket-2/index.ts";
 import { RollingPinIcon } from "./rolling-pin/index.ts";
+import { RotateAnticlockwiseIcon } from "./rotate-anticlockwise/index.ts";
+import { RotateAnticlockwise2Icon } from "./rotate-anticlockwise-2/index.ts";
+import { RotateClockwiseIcon } from "./rotate-clockwise/index.ts";
+import { RotateClockwise2Icon } from "./rotate-clockwise-2/index.ts";
 import { RoundAltArrowDownIcon } from "./round-alt-arrow-down/index.ts";
 import { RoundAltArrowLeftIcon } from "./round-alt-arrow-left/index.ts";
 import { RoundAltArrowRightIcon } from "./round-alt-arrow-right/index.ts";
@@ -870,12 +1217,20 @@ import { RoundTransferHorizontalIcon } from "./round-transfer-horizontal/index.t
 import { RoundTransferVerticalIcon } from "./round-transfer-vertical/index.ts";
 import { RoundedMagnifierIcon } from "./rounded-magnifier/index.ts";
 import { RoundedMagnifierBugIcon } from "./rounded-magnifier-bug/index.ts";
+import { RoundedMagnifierCheckIcon } from "./rounded-magnifier-check/index.ts";
+import { RoundedMagnifierSlashIcon } from "./rounded-magnifier-slash/index.ts";
+import { RoundedMagnifierXIcon } from "./rounded-magnifier-x/index.ts";
 import { RoundedMagnifierZoomInIcon } from "./rounded-magnifier-zoom-in/index.ts";
 import { RoundedMagnifierZoomOutIcon } from "./rounded-magnifier-zoom-out/index.ts";
 import { RouteIcon } from "./route/index.ts";
+import { RouteOffIcon } from "./route-off/index.ts";
 import { RoutingIcon } from "./routing/index.ts";
 import { Routing2Icon } from "./routing-2/index.ts";
 import { Routing3Icon } from "./routing-3/index.ts";
+import { Rows2Icon } from "./rows-2/index.ts";
+import { Rows3Icon } from "./rows-3/index.ts";
+import { Rows4Icon } from "./rows-4/index.ts";
+import { RssIcon } from "./rss/index.ts";
 import { RubleIcon } from "./ruble/index.ts";
 import { RugbyIcon } from "./rugby/index.ts";
 import { RulerIcon } from "./ruler/index.ts";
@@ -885,6 +1240,7 @@ import { RulerPenIcon } from "./ruler-pen/index.ts";
 import { RunningIcon } from "./running/index.ts";
 import { Running2Icon } from "./running-2/index.ts";
 import { RunningRoundIcon } from "./running-round/index.ts";
+import { RupeeIcon } from "./rupee/index.ts";
 import { SadCircleIcon } from "./sad-circle/index.ts";
 import { SadSquareIcon } from "./sad-square/index.ts";
 import { Safe2Icon } from "./safe-2/index.ts";
@@ -901,43 +1257,62 @@ import { ScissorsIcon } from "./scissors/index.ts";
 import { ScissorsSquareIcon } from "./scissors-square/index.ts";
 import { ScooterIcon } from "./scooter/index.ts";
 import { ScreenShareIcon } from "./screen-share/index.ts";
+import { ScreenShareOffIcon } from "./screen-share-off/index.ts";
 import { ScreencastIcon } from "./screencast/index.ts";
 import { Screencast2Icon } from "./screencast-2/index.ts";
 import { SdCardIcon } from "./sd-card/index.ts";
+import { SelectionIcon } from "./selection/index.ts";
 import { SendSquareIcon } from "./send-square/index.ts";
 import { SendTwiceSquareIcon } from "./send-twice-square/index.ts";
+import { SeparatorHorizontalIcon } from "./separator-horizontal/index.ts";
+import { SeparatorVerticalIcon } from "./separator-vertical/index.ts";
 import { ServerIcon } from "./server/index.ts";
 import { Server2Icon } from "./server-2/index.ts";
+import { ServerCheckIcon } from "./server-check/index.ts";
+import { ServerCogIcon } from "./server-cog/index.ts";
 import { ServerMinimalisticIcon } from "./server-minimalistic/index.ts";
+import { ServerOffIcon } from "./server-off/index.ts";
 import { ServerPathIcon } from "./server-path/index.ts";
+import { ServerPlusIcon } from "./server-plus/index.ts";
 import { ServerSquareIcon } from "./server-square/index.ts";
 import { ServerSquareCloudIcon } from "./server-square-cloud/index.ts";
 import { ServerSquareUpdateIcon } from "./server-square-update/index.ts";
+import { ServerXIcon } from "./server-x/index.ts";
 import { SettingsIcon } from "./settings/index.ts";
 import { SettingsMinimalisticIcon } from "./settings-minimalistic/index.ts";
+import { ShadowIcon } from "./shadow/index.ts";
+import { ShapeRotateIcon } from "./shape-rotate/index.ts";
 import { ShareIcon } from "./share/index.ts";
 import { ShareCircleIcon } from "./share-circle/index.ts";
+import { SheetIcon } from "./sheet/index.ts";
 import { ShieldIcon } from "./shield/index.ts";
 import { ShieldCheckIcon } from "./shield-check/index.ts";
-import { ShieldCrossIcon } from "./shield-cross/index.ts";
+import { ShieldCogIcon } from "./shield-cog/index.ts";
 import { ShieldKeyholeIcon } from "./shield-keyhole/index.ts";
 import { ShieldKeyholeMinimalisticIcon } from "./shield-keyhole-minimalistic/index.ts";
+import { ShieldLockIcon } from "./shield-lock/index.ts";
 import { ShieldMinimalisticIcon } from "./shield-minimalistic/index.ts";
 import { ShieldMinusIcon } from "./shield-minus/index.ts";
 import { ShieldNetworkIcon } from "./shield-network/index.ts";
+import { ShieldOffIcon } from "./shield-off/index.ts";
 import { ShieldPlusIcon } from "./shield-plus/index.ts";
 import { ShieldStarIcon } from "./shield-star/index.ts";
 import { ShieldUpIcon } from "./shield-up/index.ts";
 import { ShieldUserIcon } from "./shield-user/index.ts";
 import { ShieldWarningIcon } from "./shield-warning/index.ts";
+import { ShieldXIcon } from "./shield-x/index.ts";
+import { ShipIcon } from "./ship/index.ts";
 import { ShockAbsorberIcon } from "./shock-absorber/index.ts";
 import { ShopIcon } from "./shop/index.ts";
 import { Shop2Icon } from "./shop-2/index.ts";
 import { ShopMinimalisticIcon } from "./shop-minimalistic/index.ts";
 import { ShuffleIcon } from "./shuffle/index.ts";
-import { SidebarIcon } from "./sidebar/index.ts";
 import { SidebarCodeIcon } from "./sidebar-code/index.ts";
-import { SidebarMinimalisticIcon } from "./sidebar-minimalistic/index.ts";
+import { SignalIcon } from "./signal/index.ts";
+import { SignalHighIcon } from "./signal-high/index.ts";
+import { SignalLowIcon } from "./signal-low/index.ts";
+import { SignalMediumIcon } from "./signal-medium/index.ts";
+import { SignalZeroIcon } from "./signal-zero/index.ts";
 import { SignpostIcon } from "./signpost/index.ts";
 import { Signpost2Icon } from "./signpost-2/index.ts";
 import { SimCardIcon } from "./sim-card/index.ts";
@@ -948,9 +1323,11 @@ import { SirenRoundedIcon } from "./siren-rounded/index.ts";
 import { SkateboardIcon } from "./skateboard/index.ts";
 import { SkateboardingIcon } from "./skateboarding/index.ts";
 import { SkateboardingRoundIcon } from "./skateboarding-round/index.ts";
+import { SkiingIcon } from "./skiing/index.ts";
 import { SkipNextIcon } from "./skip-next/index.ts";
 import { SkipPreviousIcon } from "./skip-previous/index.ts";
 import { SkirtIcon } from "./skirt/index.ts";
+import { SkullIcon } from "./skull/index.ts";
 import { SlashCircleIcon } from "./slash-circle/index.ts";
 import { SlashSquareIcon } from "./slash-square/index.ts";
 import { SledgehammerIcon } from "./sledgehammer/index.ts";
@@ -977,6 +1354,7 @@ import { SmartphoneUpdateIcon } from "./smartphone-update/index.ts";
 import { SmartphoneVibrationIcon } from "./smartphone-vibration/index.ts";
 import { SmileCircleIcon } from "./smile-circle/index.ts";
 import { SmileSquareIcon } from "./smile-square/index.ts";
+import { SnailIcon } from "./snail/index.ts";
 import { SnowflakeIcon } from "./snowflake/index.ts";
 import { SocketIcon } from "./socket/index.ts";
 import { SofaIcon } from "./sofa/index.ts";
@@ -992,12 +1370,16 @@ import { SortVerticalIcon } from "./sort-vertical/index.ts";
 import { SoundwaveIcon } from "./soundwave/index.ts";
 import { SoundwaveCircleIcon } from "./soundwave-circle/index.ts";
 import { SoundwaveSquareIcon } from "./soundwave-square/index.ts";
+import { SparklesIcon } from "./sparkles/index.ts";
 import { SpeakerIcon } from "./speaker/index.ts";
 import { SpeakerMinimalisticIcon } from "./speaker-minimalistic/index.ts";
 import { SpecialEffectsIcon } from "./special-effects/index.ts";
 import { SpeedometerLowIcon } from "./speedometer-low/index.ts";
 import { SpeedometerMaxIcon } from "./speedometer-max/index.ts";
 import { SpeedometerMiddleIcon } from "./speedometer-middle/index.ts";
+import { SportFieldIcon } from "./sport-field/index.ts";
+import { SportShoeIcon } from "./sport-shoe/index.ts";
+import { SproutIcon } from "./sprout/index.ts";
 import { SquareAcademicCapIcon } from "./square-academic-cap/index.ts";
 import { SquareAcademicCap2Icon } from "./square-academic-cap-2/index.ts";
 import { SquareAltArrowDownIcon } from "./square-alt-arrow-down/index.ts";
@@ -1014,6 +1396,9 @@ import { SquareArrowRightUpIcon } from "./square-arrow-right-up/index.ts";
 import { SquareArrowUpIcon } from "./square-arrow-up/index.ts";
 import { SquareBottomDownIcon } from "./square-bottom-down/index.ts";
 import { SquareBottomUpIcon } from "./square-bottom-up/index.ts";
+import { SquareDashedIcon } from "./square-dashed/index.ts";
+import { SquareDotIcon } from "./square-dot/index.ts";
+import { SquareDotDashedIcon } from "./square-dot-dashed/index.ts";
 import { SquareDoubleAltArrowDownIcon } from "./square-double-alt-arrow-down/index.ts";
 import { SquareDoubleAltArrowLeftIcon } from "./square-double-alt-arrow-left/index.ts";
 import { SquareDoubleAltArrowRightIcon } from "./square-double-alt-arrow-right/index.ts";
@@ -1026,20 +1411,27 @@ import { SquareTopDownIcon } from "./square-top-down/index.ts";
 import { SquareTopUpIcon } from "./square-top-up/index.ts";
 import { SquareTransferHorizontalIcon } from "./square-transfer-horizontal/index.ts";
 import { SquareTransferVerticalIcon } from "./square-transfer-vertical/index.ts";
+import { SquirrelIcon } from "./squirrel/index.ts";
 import { SsdRoundIcon } from "./ssd-round/index.ts";
 import { SsdSquareIcon } from "./ssd-square/index.ts";
 import { StarIcon } from "./star/index.ts";
 import { Star2Icon } from "./star-2/index.ts";
 import { StarAngleIcon } from "./star-angle/index.ts";
+import { StarCheckIcon } from "./star-check/index.ts";
 import { StarCircleIcon } from "./star-circle/index.ts";
 import { StarFallIcon } from "./star-fall/index.ts";
 import { StarFall2Icon } from "./star-fall-2/index.ts";
 import { StarFallMinimalisticIcon } from "./star-fall-minimalistic/index.ts";
 import { StarFallMinimalistic2Icon } from "./star-fall-minimalistic-2/index.ts";
+import { StarHalfIcon } from "./star-half/index.ts";
+import { StarMinusIcon } from "./star-minus/index.ts";
+import { StarOffIcon } from "./star-off/index.ts";
+import { StarPlusIcon } from "./star-plus/index.ts";
 import { StarRainbowIcon } from "./star-rainbow/index.ts";
 import { StarRingIcon } from "./star-ring/index.ts";
 import { StarRingsIcon } from "./star-rings/index.ts";
 import { StarShineIcon } from "./star-shine/index.ts";
+import { StarXIcon } from "./star-x/index.ts";
 import { StarsIcon } from "./stars/index.ts";
 import { Stars2Icon } from "./stars-2/index.ts";
 import { StarsLineIcon } from "./stars-line/index.ts";
@@ -1064,7 +1456,10 @@ import { StreetsNavigationIcon } from "./streets-navigation/index.ts";
 import { StretchingIcon } from "./stretching/index.ts";
 import { StretchingRoundIcon } from "./stretching-round/index.ts";
 import { StructureIcon } from "./structure/index.ts";
+import { SubscriptIcon } from "./subscript/index.ts";
 import { SubtitlesIcon } from "./subtitles/index.ts";
+import { SubtractIcon } from "./subtract/index.ts";
+import { SubtractMinimalisticIcon } from "./subtract-minimalistic/index.ts";
 import { SuitcaseIcon } from "./suitcase/index.ts";
 import { SuitcaseLinesIcon } from "./suitcase-lines/index.ts";
 import { SuitcaseTagIcon } from "./suitcase-tag/index.ts";
@@ -1073,24 +1468,39 @@ import { Sun2Icon } from "./sun-2/index.ts";
 import { SunFogIcon } from "./sun-fog/index.ts";
 import { SunriseIcon } from "./sunrise/index.ts";
 import { SunsetIcon } from "./sunset/index.ts";
+import { SuperscriptIcon } from "./superscript/index.ts";
 import { SuspensionIcon } from "./suspension/index.ts";
 import { SuspensionBoltIcon } from "./suspension-bolt/index.ts";
 import { SuspensionCrossIcon } from "./suspension-cross/index.ts";
 import { SwimmingIcon } from "./swimming/index.ts";
+import { SwimmingPoolIcon } from "./swimming-pool/index.ts";
 import { SyringeIcon } from "./syringe/index.ts";
 import { TShirtIcon } from "./t-shirt/index.ts";
+import { TableIcon } from "./table/index.ts";
+import { TableCellsMergeIcon } from "./table-cells-merge/index.ts";
+import { TableCellsSplitIcon } from "./table-cells-split/index.ts";
+import { TableColumnsSplitIcon } from "./table-columns-split/index.ts";
+import { TableMinimalisticIcon } from "./table-minimalistic/index.ts";
+import { TablePropertiesIcon } from "./table-properties/index.ts";
+import { TableRowsSplitIcon } from "./table-rows-split/index.ts";
 import { TabletIcon } from "./tablet/index.ts";
 import { TagIcon } from "./tag/index.ts";
 import { TagHorizontalIcon } from "./tag-horizontal/index.ts";
+import { TagPlusIcon } from "./tag-plus/index.ts";
 import { TagPriceIcon } from "./tag-price/index.ts";
+import { TagXIcon } from "./tag-x/index.ts";
 import { TargetIcon } from "./target/index.ts";
 import { TeaCupIcon } from "./tea-cup/index.ts";
 import { TelescopeIcon } from "./telescope/index.ts";
 import { TemperatureIcon } from "./temperature/index.ts";
 import { TennisIcon } from "./tennis/index.ts";
 import { Tennis2Icon } from "./tennis-2/index.ts";
+import { TennisRacketIcon } from "./tennis-racket/index.ts";
 import { TestTubeIcon } from "./test-tube/index.ts";
 import { TestTubeMinimalisticIcon } from "./test-tube-minimalistic/index.ts";
+import { TextAlignCenterIcon } from "./text-align-center/index.ts";
+import { TextAlignLeftIcon } from "./text-align-left/index.ts";
+import { TextAlignRightIcon } from "./text-align-right/index.ts";
 import { TextBoldIcon } from "./text-bold/index.ts";
 import { TextBoldCircleIcon } from "./text-bold-circle/index.ts";
 import { TextBoldSquareIcon } from "./text-bold-square/index.ts";
@@ -1101,6 +1511,7 @@ import { TextCrossSquareIcon } from "./text-cross-square/index.ts";
 import { TextFieldIcon } from "./text-field/index.ts";
 import { TextFieldFocusIcon } from "./text-field-focus/index.ts";
 import { TextFormatIcon } from "./text-format/index.ts";
+import { TextHeadingIcon } from "./text-heading/index.ts";
 import { TextItalicIcon } from "./text-italic/index.ts";
 import { TextItalicCircleIcon } from "./text-italic-circle/index.ts";
 import { TextItalicSquareIcon } from "./text-italic-square/index.ts";
@@ -1112,10 +1523,17 @@ import { TextUnderlineCircleIcon } from "./text-underline-circle/index.ts";
 import { TextUnderlineCrossIcon } from "./text-underline-cross/index.ts";
 import { ThermometerIcon } from "./thermometer/index.ts";
 import { ThreeSquaresIcon } from "./three-squares/index.ts";
-import { TickerStarIcon } from "./ticker-star/index.ts";
 import { TicketIcon } from "./ticket/index.ts";
+import { TicketCheckIcon } from "./ticket-check/index.ts";
+import { TicketMinusIcon } from "./ticket-minus/index.ts";
+import { TicketPlusIcon } from "./ticket-plus/index.ts";
 import { TicketSaleIcon } from "./ticket-sale/index.ts";
+import { TicketStarIcon } from "./ticket-star/index.ts";
+import { TicketXIcon } from "./ticket-x/index.ts";
 import { ToPipIcon } from "./to-pip/index.ts";
+import { ToggleLeftIcon } from "./toggle-left/index.ts";
+import { ToggleRightIcon } from "./toggle-right/index.ts";
+import { ToolboxIcon } from "./toolbox/index.ts";
 import { TornadoIcon } from "./tornado/index.ts";
 import { TornadoSmallIcon } from "./tornado-small/index.ts";
 import { TrafficIcon } from "./traffic/index.ts";
@@ -1123,6 +1541,7 @@ import { TrafficEconomyIcon } from "./traffic-economy/index.ts";
 import { TramIcon } from "./tram/index.ts";
 import { TransferHorizontalIcon } from "./transfer-horizontal/index.ts";
 import { TransferVerticalIcon } from "./transfer-vertical/index.ts";
+import { TranslateIcon } from "./translate/index.ts";
 import { TranslationIcon } from "./translation/index.ts";
 import { Translation2Icon } from "./translation-2/index.ts";
 import { TransmissionIcon } from "./transmission/index.ts";
@@ -1134,6 +1553,8 @@ import { TrashBinMinimalistic2Icon } from "./trash-bin-minimalistic-2/index.ts";
 import { TrashBinTrashIcon } from "./trash-bin-trash/index.ts";
 import { TreadmillIcon } from "./treadmill/index.ts";
 import { TreadmillRoundIcon } from "./treadmill-round/index.ts";
+import { TreeIcon } from "./tree/index.ts";
+import { TruckIcon } from "./truck/index.ts";
 import { TuningIcon } from "./tuning/index.ts";
 import { Tuning2Icon } from "./tuning-2/index.ts";
 import { Tuning3Icon } from "./tuning-3/index.ts";
@@ -1143,11 +1564,13 @@ import { TuningSquare2Icon } from "./tuning-square-2/index.ts";
 import { TurntableIcon } from "./turntable/index.ts";
 import { TurntableMinimalisticIcon } from "./turntable-minimalistic/index.ts";
 import { TurntableMusicNoteIcon } from "./turntable-music-note/index.ts";
+import { TurtleIcon } from "./turtle/index.ts";
 import { TvIcon } from "./tv/index.ts";
 import { UfoIcon } from "./ufo/index.ts";
 import { Ufo2Icon } from "./ufo-2/index.ts";
 import { Ufo3Icon } from "./ufo-3/index.ts";
 import { UmbrellaIcon } from "./umbrella/index.ts";
+import { UmbrellaOffIcon } from "./umbrella-off/index.ts";
 import { UndoLeftIcon } from "./undo-left/index.ts";
 import { UndoLeftRoundIcon } from "./undo-left-round/index.ts";
 import { UndoLeftRoundSquareIcon } from "./undo-left-round-square/index.ts";
@@ -1156,6 +1579,7 @@ import { UndoRightIcon } from "./undo-right/index.ts";
 import { UndoRightRoundIcon } from "./undo-right-round/index.ts";
 import { UndoRightRoundSquareIcon } from "./undo-right-round-square/index.ts";
 import { UndoRightSquareIcon } from "./undo-right-square/index.ts";
+import { UnionIcon } from "./union/index.ts";
 import { UnlinkIcon } from "./unlink/index.ts";
 import { UnlinkMinimalisticIcon } from "./unlink-minimalistic/index.ts";
 import { UnreadIcon } from "./unread/index.ts";
@@ -1174,23 +1598,29 @@ import { UserBlockRoundedIcon } from "./user-block-rounded/index.ts";
 import { UserCheckIcon } from "./user-check/index.ts";
 import { UserCheckRoundedIcon } from "./user-check-rounded/index.ts";
 import { UserCircleIcon } from "./user-circle/index.ts";
-import { UserCrossIcon } from "./user-cross/index.ts";
+import { UserCogIcon } from "./user-cog/index.ts";
 import { UserCrossRoundedIcon } from "./user-cross-rounded/index.ts";
 import { UserHandUpIcon } from "./user-hand-up/index.ts";
 import { UserHandsIcon } from "./user-hands/index.ts";
 import { UserHeartIcon } from "./user-heart/index.ts";
 import { UserHeartRoundedIcon } from "./user-heart-rounded/index.ts";
 import { UserIdIcon } from "./user-id/index.ts";
+import { UserLockIcon } from "./user-lock/index.ts";
 import { UserMinusIcon } from "./user-minus/index.ts";
 import { UserMinusRoundedIcon } from "./user-minus-rounded/index.ts";
+import { UserPenIcon } from "./user-pen/index.ts";
 import { UserPlusIcon } from "./user-plus/index.ts";
 import { UserPlusRoundedIcon } from "./user-plus-rounded/index.ts";
 import { UserRoundedIcon } from "./user-rounded/index.ts";
+import { UserSearchIcon } from "./user-search/index.ts";
 import { UserSpeakIcon } from "./user-speak/index.ts";
 import { UserSpeakRoundedIcon } from "./user-speak-rounded/index.ts";
+import { UserXIcon } from "./user-x/index.ts";
 import { UsersGroupRoundedIcon } from "./users-group-rounded/index.ts";
 import { UsersGroupTwoRoundedIcon } from "./users-group-two-rounded/index.ts";
 import { VanityIcon } from "./vanity/index.ts";
+import { VariableBracketsIcon } from "./variable-brackets/index.ts";
+import { VariableSquareIcon } from "./variable-square/index.ts";
 import { VerifiedCheckIcon } from "./verified-check/index.ts";
 import { VideoFrameIcon } from "./video-frame/index.ts";
 import { VideoFrame2Icon } from "./video-frame-2/index.ts";
@@ -1201,7 +1631,8 @@ import { VideoFramePlayVerticalIcon } from "./video-frame-play-vertical/index.ts
 import { VideoFrameReplaceIcon } from "./video-frame-replace/index.ts";
 import { VideoLibraryIcon } from "./video-library/index.ts";
 import { VideocameraIcon } from "./videocamera/index.ts";
-import { VideocameraAddIcon } from "./videocamera-add/index.ts";
+import { VideocameraOffIcon } from "./videocamera-off/index.ts";
+import { VideocameraPlusIcon } from "./videocamera-plus/index.ts";
 import { VideocameraRecordIcon } from "./videocamera-record/index.ts";
 import { VinylIcon } from "./vinyl/index.ts";
 import { VinylRecordIcon } from "./vinyl-record/index.ts";
@@ -1209,9 +1640,9 @@ import { VirusIcon } from "./virus/index.ts";
 import { VolleyballIcon } from "./volleyball/index.ts";
 import { Volleyball2Icon } from "./volleyball-2/index.ts";
 import { VolumeIcon } from "./volume/index.ts";
-import { VolumeCrossIcon } from "./volume-cross/index.ts";
 import { VolumeKnobIcon } from "./volume-knob/index.ts";
 import { VolumeLoudIcon } from "./volume-loud/index.ts";
+import { VolumeOffIcon } from "./volume-off/index.ts";
 import { VolumeSmallIcon } from "./volume-small/index.ts";
 import { WalkingIcon } from "./walking/index.ts";
 import { WalkingRoundIcon } from "./walking-round/index.ts";
@@ -1219,6 +1650,7 @@ import { WalletIcon } from "./wallet/index.ts";
 import { Wallet2Icon } from "./wallet-2/index.ts";
 import { WalletMoneyIcon } from "./wallet-money/index.ts";
 import { WallpaperIcon } from "./wallpaper/index.ts";
+import { WarpIcon } from "./warp/index.ts";
 import { WashingMachineIcon } from "./washing-machine/index.ts";
 import { WashingMachineMinimalisticIcon } from "./washing-machine-minimalistic/index.ts";
 import { WatchRoundIcon } from "./watch-round/index.ts";
@@ -1229,19 +1661,29 @@ import { WaterIcon } from "./water/index.ts";
 import { WaterSunIcon } from "./water-sun/index.ts";
 import { WaterdropIcon } from "./waterdrop/index.ts";
 import { WaterdropsIcon } from "./waterdrops/index.ts";
+import { WebcamIcon } from "./webcam/index.ts";
+import { WebcamOffIcon } from "./webcam-off/index.ts";
 import { WheelIcon } from "./wheel/index.ts";
 import { WheelAngleIcon } from "./wheel-angle/index.ts";
 import { WhiskIcon } from "./whisk/index.ts";
+import { WhistleIcon } from "./whistle/index.ts";
+import { WiFiIcon } from "./wi-fi/index.ts";
+import { WiFiCogIcon } from "./wi-fi-cog/index.ts";
+import { WiFiHighIcon } from "./wi-fi-high/index.ts";
+import { WiFiLowIcon } from "./wi-fi-low/index.ts";
+import { WiFiNoneIcon } from "./wi-fi-none/index.ts";
+import { WiFiOffIcon } from "./wi-fi-off/index.ts";
 import { WiFiRouterIcon } from "./wi-fi-router/index.ts";
 import { WiFiRouterMinimalisticIcon } from "./wi-fi-router-minimalistic/index.ts";
 import { WiFiRouterRoundIcon } from "./wi-fi-router-round/index.ts";
+import { WiFiXIcon } from "./wi-fi-x/index.ts";
 import { WidgetIcon } from "./widget/index.ts";
 import { Widget2Icon } from "./widget-2/index.ts";
 import { Widget3Icon } from "./widget-3/index.ts";
 import { Widget4Icon } from "./widget-4/index.ts";
 import { Widget5Icon } from "./widget-5/index.ts";
 import { Widget6Icon } from "./widget-6/index.ts";
-import { WidgetAddIcon } from "./widget-add/index.ts";
+import { WidgetPlusIcon } from "./widget-plus/index.ts";
 import { WinRarIcon } from "./win-rar/index.ts";
 import { WindIcon } from "./wind/index.ts";
 import { WindowFrameIcon } from "./window-frame/index.ts";
@@ -1249,11 +1691,16 @@ import { WineglassIcon } from "./wineglass/index.ts";
 import { WineglassTriangleIcon } from "./wineglass-triangle/index.ts";
 import { WirelessChargeIcon } from "./wireless-charge/index.ts";
 import { WomenIcon } from "./women/index.ts";
+import { WorkflowIcon } from "./workflow/index.ts";
+import { WrenchIcon } from "./wrench/index.ts";
+import { WrenchOffIcon } from "./wrench-off/index.ts";
 import { XxxIcon } from "./xxx/index.ts";
-import { ZipFileIcon } from "./zip-file/index.ts";
+import { YenIcon } from "./yen/index.ts";
+import { YogaMatIcon } from "./yoga-mat/index.ts";
 
 export const iconRegistry: IconRegistry = {
     accessibility: AccessibilityIcon,
+    add: AddIcon,
     "add-circle": AddCircleIcon,
     "add-folder": AddFolderIcon,
     "add-square": AddSquareIcon,
@@ -1267,13 +1714,14 @@ export const iconRegistry: IconRegistry = {
     "airbuds-charge": AirbudsChargeIcon,
     "airbuds-check": AirbudsCheckIcon,
     "airbuds-left": AirbudsLeftIcon,
-    "airbuds-remove": AirbudsRemoveIcon,
     "airbuds-right": AirbudsRightIcon,
+    "airbuds-x": AirbudsXIcon,
+    airplane: AirplaneIcon,
     alarm: AlarmIcon,
-    "alarm-add": AlarmAddIcon,
+    "alarm-minus": AlarmMinusIcon,
     "alarm-pause": AlarmPauseIcon,
     "alarm-play": AlarmPlayIcon,
-    "alarm-remove": AlarmRemoveIcon,
+    "alarm-plus": AlarmPlusIcon,
     "alarm-sleep": AlarmSleepIcon,
     "alarm-turn-off": AlarmTurnOffIcon,
     album: AlbumIcon,
@@ -1289,27 +1737,40 @@ export const iconRegistry: IconRegistry = {
     "alt-arrow-left": AltArrowLeftIcon,
     "alt-arrow-right": AltArrowRightIcon,
     "alt-arrow-up": AltArrowUpIcon,
+    anchor: AnchorIcon,
+    apple: AppleIcon,
     archive: ArchiveIcon,
     "archive-check": ArchiveCheckIcon,
     "archive-down": ArchiveDownIcon,
     "archive-down-minimalistic": ArchiveDownMinimalisticIcon,
     "archive-minimalistic": ArchiveMinimalisticIcon,
+    "archive-minimalistic-x": ArchiveMinimalisticXIcon,
     "archive-up": ArchiveUpIcon,
     "archive-up-minimalistic": ArchiveUpMinimalisticIcon,
+    "archive-x": ArchiveXIcon,
     armchair: ArmchairIcon,
     "armchair-2": Armchair2Icon,
     "arrow-down": ArrowDownIcon,
+    "arrow-down-from-line": ArrowDownFromLineIcon,
+    "arrow-down-to-line": ArrowDownToLineIcon,
     "arrow-left": ArrowLeftIcon,
     "arrow-left-down": ArrowLeftDownIcon,
+    "arrow-left-from-line": ArrowLeftFromLineIcon,
+    "arrow-left-to-line": ArrowLeftToLineIcon,
     "arrow-left-up": ArrowLeftUpIcon,
     "arrow-right": ArrowRightIcon,
     "arrow-right-down": ArrowRightDownIcon,
+    "arrow-right-from-line": ArrowRightFromLineIcon,
+    "arrow-right-to-line": ArrowRightToLineIcon,
     "arrow-right-up": ArrowRightUpIcon,
     "arrow-to-down-left": ArrowToDownLeftIcon,
     "arrow-to-down-right": ArrowToDownRightIcon,
     "arrow-to-top-left": ArrowToTopLeftIcon,
     "arrow-to-top-right": ArrowToTopRightIcon,
     "arrow-up": ArrowUpIcon,
+    "arrow-up-from-line": ArrowUpFromLineIcon,
+    "arrow-up-to-line": ArrowUpToLineIcon,
+    asterisk: AsteriskIcon,
     asteroid: AsteroidIcon,
     atom: AtomIcon,
     "augmented-reality": AugmentedRealityIcon,
@@ -1322,16 +1783,22 @@ export const iconRegistry: IconRegistry = {
     "bag-4": Bag4Icon,
     "bag-5": Bag5Icon,
     "bag-check": BagCheckIcon,
-    "bag-cross": BagCrossIcon,
     "bag-heart": BagHeartIcon,
     "bag-music": BagMusicIcon,
     "bag-music-2": BagMusic2Icon,
     "bag-smile": BagSmileIcon,
+    "bag-x": BagXIcon,
     balloon: BalloonIcon,
     balls: BallsIcon,
+    bank: BankIcon,
     banknote: BanknoteIcon,
     "banknote-2": Banknote2Icon,
+    "banknote-check": BanknoteCheckIcon,
+    "banknote-x": BanknoteXIcon,
     "bar-chair": BarChairIcon,
+    barcode: BarcodeIcon,
+    "barcode-scan": BarcodeScanIcon,
+    baseball: BaseballIcon,
     basketball: BasketballIcon,
     bath: BathIcon,
     "battery-charge": BatteryChargeIcon,
@@ -1348,21 +1815,33 @@ export const iconRegistry: IconRegistry = {
     "bedside-table-3": BedsideTable3Icon,
     "bedside-table-4": BedsideTable4Icon,
     bell: BellIcon,
+    "bell-check": BellCheckIcon,
+    "bell-minus": BellMinusIcon,
     "bell-off": BellOffIcon,
+    "bell-plus": BellPlusIcon,
     "bell-ring": BellRingIcon,
+    "bell-x": BellXIcon,
     "benzene-ring": BenzeneRingIcon,
+    "biceps-flexed": BicepsFlexedIcon,
+    bicycle: BicycleIcon,
     bicycling: BicyclingIcon,
     "bicycling-round": BicyclingRoundIcon,
     bill: BillIcon,
     "bill-2": Bill2Icon,
     "bill-check": BillCheckIcon,
-    "bill-cross": BillCrossIcon,
     "bill-list": BillListIcon,
+    "bill-x": BillXIcon,
+    binoculars: BinocularsIcon,
+    bird: BirdIcon,
+    bitcoin: BitcoinIcon,
     "black-hole": BlackHoleIcon,
     "black-hole-2": BlackHole2Icon,
     "black-hole-3": BlackHole3Icon,
+    blend: BlendIcon,
+    blocks: BlocksIcon,
     bluetooth: BluetoothIcon,
     "bluetooth-circle": BluetoothCircleIcon,
+    "bluetooth-off": BluetoothOffIcon,
     "bluetooth-square": BluetoothSquareIcon,
     "bluetooth-wave": BluetoothWaveIcon,
     body: BodyIcon,
@@ -1382,34 +1861,62 @@ export const iconRegistry: IconRegistry = {
     "book-2": Book2Icon,
     "book-bookmark": BookBookmarkIcon,
     "book-bookmark-minimalistic": BookBookmarkMinimalisticIcon,
+    "book-check": BookCheckIcon,
+    "book-lock": BookLockIcon,
     "book-minimalistic": BookMinimalisticIcon,
+    "book-minus": BookMinusIcon,
+    "book-plus": BookPlusIcon,
+    "book-search": BookSearchIcon,
+    "book-x": BookXIcon,
     bookmark: BookmarkIcon,
+    "bookmark-check": BookmarkCheckIcon,
     "bookmark-circle": BookmarkCircleIcon,
+    "bookmark-minus": BookmarkMinusIcon,
+    "bookmark-off": BookmarkOffIcon,
     "bookmark-opened": BookmarkOpenedIcon,
+    "bookmark-plus": BookmarkPlusIcon,
     "bookmark-square": BookmarkSquareIcon,
     "bookmark-square-minimalistic": BookmarkSquareMinimalisticIcon,
+    "bookmark-x": BookmarkXIcon,
     boombox: BoomboxIcon,
+    bot: BotIcon,
+    "bot-off": BotOffIcon,
+    "bot-plus": BotPlusIcon,
+    "bot-x": BotXIcon,
     bottle: BottleIcon,
+    "bow-arrow": BowArrowIcon,
     bowling: BowlingIcon,
     box: BoxIcon,
     "box-minimalistic": BoxMinimalisticIcon,
+    "boxing-glove": BoxingGloveIcon,
+    braces: BracesIcon,
+    brackets: BracketsIcon,
+    brain: BrainIcon,
     "branching-paths-down": BranchingPathsDownIcon,
     "branching-paths-up": BranchingPathsUpIcon,
     broom: BroomIcon,
+    "brush-cross-pen": BrushCrossPenIcon,
     bug: BugIcon,
     "bug-minimalistic": BugMinimalisticIcon,
+    "bug-off": BugOffIcon,
     buildings: BuildingsIcon,
     "buildings-2": Buildings2Icon,
     "buildings-3": Buildings3Icon,
+    burger: BurgerIcon,
     bus: BusIcon,
+    butterfly: ButterflyIcon,
+    cake: CakeIcon,
     calculator: CalculatorIcon,
     "calculator-minimalistic": CalculatorMinimalisticIcon,
     calendar: CalendarIcon,
-    "calendar-add": CalendarAddIcon,
+    "calendar-check": CalendarCheckIcon,
     "calendar-date": CalendarDateIcon,
     "calendar-mark": CalendarMarkIcon,
     "calendar-minimalistic": CalendarMinimalisticIcon,
+    "calendar-plus": CalendarPlusIcon,
+    "calendar-range": CalendarRangeIcon,
     "calendar-search": CalendarSearchIcon,
+    "calendar-x": CalendarXIcon,
     "call-cancel": CallCancelIcon,
     "call-cancel-rounded": CallCancelRoundedIcon,
     "call-chat": CallChatIcon,
@@ -1419,10 +1926,12 @@ export const iconRegistry: IconRegistry = {
     "call-medicine": CallMedicineIcon,
     "call-medicine-rounded": CallMedicineRoundedIcon,
     camera: CameraIcon,
-    "camera-add": CameraAddIcon,
     "camera-minimalistic": CameraMinimalisticIcon,
+    "camera-off": CameraOffIcon,
+    "camera-plus": CameraPlusIcon,
     "camera-rotate": CameraRotateIcon,
     "camera-square": CameraSquareIcon,
+    car: CarIcon,
     "car-battery": CarBatteryIcon,
     card: CardIcon,
     "card-2": Card2Icon,
@@ -1437,13 +1946,13 @@ export const iconRegistry: IconRegistry = {
     "cart-4": Cart4Icon,
     "cart-5": Cart5Icon,
     "cart-check": CartCheckIcon,
-    "cart-cross": CartCrossIcon,
     "cart-large": CartLargeIcon,
     "cart-large-2": CartLarge2Icon,
     "cart-large-3": CartLarge3Icon,
     "cart-large-4": CartLarge4Icon,
     "cart-large-minimalistic": CartLargeMinimalisticIcon,
     "cart-plus": CartPlusIcon,
+    "cart-x": CartXIcon,
     case: CaseIcon,
     "case-minimalistic": CaseMinimalisticIcon,
     "case-round": CaseRoundIcon,
@@ -1457,36 +1966,68 @@ export const iconRegistry: IconRegistry = {
     chandelier: ChandelierIcon,
     chart: ChartIcon,
     "chart-2": Chart2Icon,
+    "chart-area": ChartAreaIcon,
+    "chart-candlestick": ChartCandlestickIcon,
+    "chart-gantt": ChartGanttIcon,
+    "chart-scatter": ChartScatterIcon,
     "chart-square": ChartSquareIcon,
-    "chat-dots": ChatDotsIcon,
-    "chat-line": ChatLineIcon,
+    "chart-square-2": ChartSquare2Icon,
     "chat-round": ChatRoundIcon,
     "chat-round-call": ChatRoundCallIcon,
     "chat-round-check": ChatRoundCheckIcon,
+    "chat-round-code": ChatRoundCodeIcon,
     "chat-round-dots": ChatRoundDotsIcon,
     "chat-round-like": ChatRoundLikeIcon,
     "chat-round-line": ChatRoundLineIcon,
     "chat-round-money": ChatRoundMoneyIcon,
+    "chat-round-off": ChatRoundOffIcon,
+    "chat-round-plus": ChatRoundPlusIcon,
+    "chat-round-question-mark": ChatRoundQuestionMarkIcon,
+    "chat-round-quote": ChatRoundQuoteIcon,
+    "chat-round-replay": ChatRoundReplayIcon,
     "chat-round-unread": ChatRoundUnreadIcon,
     "chat-round-video": ChatRoundVideoIcon,
+    "chat-round-warning": ChatRoundWarningIcon,
+    "chat-round-x": ChatRoundXIcon,
     "chat-square": ChatSquareIcon,
-    "chat-square-2": ChatSquare2Icon,
     "chat-square-arrow": ChatSquareArrowIcon,
     "chat-square-call": ChatSquareCallIcon,
     "chat-square-check": ChatSquareCheckIcon,
     "chat-square-code": ChatSquareCodeIcon,
+    "chat-square-dots": ChatSquareDotsIcon,
     "chat-square-like": ChatSquareLikeIcon,
-    "chat-unread": ChatUnreadIcon,
+    "chat-square-line": ChatSquareLineIcon,
+    "chat-square-off": ChatSquareOffIcon,
+    "chat-square-plus": ChatSquarePlusIcon,
+    "chat-square-question-mark": ChatSquareQuestionMarkIcon,
+    "chat-square-quote": ChatSquareQuoteIcon,
+    "chat-square-replay": ChatSquareReplayIcon,
+    "chat-square-unread": ChatSquareUnreadIcon,
+    "chat-square-warning": ChatSquareWarningIcon,
+    "chat-square-x": ChatSquareXIcon,
+    check: CheckIcon,
     "check-circle": CheckCircleIcon,
     "check-read": CheckReadIcon,
     "check-square": CheckSquareIcon,
+    checkerboard: CheckerboardIcon,
     checklist: ChecklistIcon,
     "checklist-minimalistic": ChecklistMinimalisticIcon,
     "chef-hat": ChefHatIcon,
     "chef-hat-heart": ChefHatHeartIcon,
     "chef-hat-minimalistic": ChefHatMinimalisticIcon,
+    "chevron-first": ChevronFirstIcon,
+    "chevron-last": ChevronLastIcon,
+    "chevrons-down-up": ChevronsDownUpIcon,
+    "chevrons-left-right": ChevronsLeftRightIcon,
+    "chevrons-left-right-ellipsis": ChevronsLeftRightEllipsisIcon,
+    "chevrons-right-left": ChevronsRightLeftIcon,
+    "chevrons-up-down": ChevronsUpDownIcon,
+    circle: CircleIcon,
     "circle-bottom-down": CircleBottomDownIcon,
     "circle-bottom-up": CircleBottomUpIcon,
+    "circle-dashed": CircleDashedIcon,
+    "circle-dot": CircleDotIcon,
+    "circle-dot-dashed": CircleDotDashedIcon,
     "circle-top-down": CircleTopDownIcon,
     "circle-top-up": CircleTopUpIcon,
     city: CityIcon,
@@ -1497,14 +2038,21 @@ export const iconRegistry: IconRegistry = {
     "clapperboard-play": ClapperboardPlayIcon,
     "clapperboard-text": ClapperboardTextIcon,
     clipboard: ClipboardIcon,
-    "clipboard-add": ClipboardAddIcon,
     "clipboard-check": ClipboardCheckIcon,
+    "clipboard-clock": ClipboardClockIcon,
+    "clipboard-copy": ClipboardCopyIcon,
     "clipboard-heart": ClipboardHeartIcon,
     "clipboard-list": ClipboardListIcon,
-    "clipboard-remove": ClipboardRemoveIcon,
+    "clipboard-minus": ClipboardMinusIcon,
+    "clipboard-paste": ClipboardPasteIcon,
+    "clipboard-pen": ClipboardPenIcon,
+    "clipboard-plus": ClipboardPlusIcon,
     "clipboard-text": ClipboardTextIcon,
+    "clipboard-type": ClipboardTypeIcon,
+    "clipboard-x": ClipboardXIcon,
     "clock-circle": ClockCircleIcon,
     "clock-square": ClockSquareIcon,
+    close: CloseIcon,
     "close-circle": CloseCircleIcon,
     "close-square": CloseSquareIcon,
     closet: ClosetIcon,
@@ -1513,10 +2061,10 @@ export const iconRegistry: IconRegistry = {
     "cloud-bolt": CloudBoltIcon,
     "cloud-bolt-minimalistic": CloudBoltMinimalisticIcon,
     "cloud-check": CloudCheckIcon,
-    "cloud-cross": CloudCrossIcon,
+    "cloud-cog": CloudCogIcon,
     "cloud-download": CloudDownloadIcon,
-    "cloud-file": CloudFileIcon,
     "cloud-minus": CloudMinusIcon,
+    "cloud-off": CloudOffIcon,
     "cloud-plus": CloudPlusIcon,
     "cloud-rain": CloudRainIcon,
     "cloud-snowfall": CloudSnowfallIcon,
@@ -1525,18 +2073,24 @@ export const iconRegistry: IconRegistry = {
     "cloud-storm": CloudStormIcon,
     "cloud-sun": CloudSunIcon,
     "cloud-sun-2": CloudSun2Icon,
+    "cloud-sync": CloudSyncIcon,
     "cloud-upload": CloudUploadIcon,
     "cloud-waterdrop": CloudWaterdropIcon,
     "cloud-waterdrops": CloudWaterdropsIcon,
+    "cloud-x": CloudXIcon,
     clouds: CloudsIcon,
     "cloudy-moon": CloudyMoonIcon,
     code: CodeIcon,
     "code-2": Code2Icon,
     "code-circle": CodeCircleIcon,
-    "code-file": CodeFileIcon,
     "code-scan": CodeScanIcon,
     "code-square": CodeSquareIcon,
+    coins: CoinsIcon,
     "colour-tuning": ColourTuningIcon,
+    "columns-2": Columns2Icon,
+    "columns-3": Columns3Icon,
+    "columns-3-cog": Columns3CogIcon,
+    "columns-4": Columns4Icon,
     command: CommandIcon,
     compass: CompassIcon,
     "compass-big": CompassBigIcon,
@@ -1547,7 +2101,14 @@ export const iconRegistry: IconRegistry = {
     "confetti-minimalistic": ConfettiMinimalisticIcon,
     "confounded-circle": ConfoundedCircleIcon,
     "confounded-square": ConfoundedSquareIcon,
+    container: ContainerIcon,
+    contrast: ContrastIcon,
+    cookie: CookieIcon,
     copy: CopyIcon,
+    "copy-check": CopyCheckIcon,
+    "copy-minus": CopyMinusIcon,
+    "copy-plus": CopyPlusIcon,
+    "copy-x": CopyXIcon,
     copyright: CopyrightIcon,
     corkscrew: CorkscrewIcon,
     cosmetic: CosmeticIcon,
@@ -1556,6 +2117,7 @@ export const iconRegistry: IconRegistry = {
     cpu: CpuIcon,
     "cpu-bolt": CpuBoltIcon,
     "creative-commons": CreativeCommonsIcon,
+    cricket: CricketIcon,
     crop: CropIcon,
     "crop-minimalistic": CropMinimalisticIcon,
     crown: CrownIcon,
@@ -1569,23 +2131,35 @@ export const iconRegistry: IconRegistry = {
     "cup-paper": CupPaperIcon,
     "cup-star": CupStarIcon,
     cursor: CursorIcon,
+    "cursor-click": CursorClickIcon,
     "cursor-square": CursorSquareIcon,
     danger: DangerIcon,
     "danger-circle": DangerCircleIcon,
     "danger-square": DangerSquareIcon,
     "danger-triangle": DangerTriangleIcon,
     database: DatabaseIcon,
+    "database-check": DatabaseCheckIcon,
+    "database-minus": DatabaseMinusIcon,
+    "database-plus": DatabasePlusIcon,
+    "database-search": DatabaseSearchIcon,
+    "database-x": DatabaseXIcon,
     delivery: DeliveryIcon,
     devices: DevicesIcon,
     "diagram-down": DiagramDownIcon,
     "diagram-up": DiagramUpIcon,
     dialog: DialogIcon,
     "dialog-2": Dialog2Icon,
+    diamond: DiamondIcon,
+    "diamond-minus": DiamondMinusIcon,
+    "diamond-plus": DiamondPlusIcon,
+    dice: DiceIcon,
     diploma: DiplomaIcon,
     "diploma-verified": DiplomaVerifiedIcon,
     diskette: DisketteIcon,
     dislike: DislikeIcon,
     display: DisplayIcon,
+    distort: DistortIcon,
+    divide: DivideIcon,
     dna: DnaIcon,
     document: DocumentIcon,
     "document-2": Document2Icon,
@@ -1594,10 +2168,12 @@ export const iconRegistry: IconRegistry = {
     "document-text": DocumentTextIcon,
     documents: DocumentsIcon,
     "documents-minimalistic": DocumentsMinimalisticIcon,
+    dog: DogIcon,
     dollar: DollarIcon,
     "dollar-minimalistic": DollarMinimalisticIcon,
     donut: DonutIcon,
     "donut-bitten": DonutBittenIcon,
+    "door-closed": DoorClosedIcon,
     "double-alt-arrow-down": DoubleAltArrowDownIcon,
     "double-alt-arrow-left": DoubleAltArrowLeftIcon,
     "double-alt-arrow-right": DoubleAltArrowRightIcon,
@@ -1619,14 +2195,18 @@ export const iconRegistry: IconRegistry = {
     "dumbbells-2": Dumbbells2Icon,
     earth: EarthIcon,
     "electric-refueling": ElectricRefuelingIcon,
+    ellipse: EllipseIcon,
     "emoji-funny-circle": EmojiFunnyCircleIcon,
     "emoji-funny-square": EmojiFunnySquareIcon,
     "end-call": EndCallIcon,
     "end-call-rounded": EndCallRoundedIcon,
+    equal: EqualIcon,
     eraser: EraserIcon,
     "eraser-circle": EraserCircleIcon,
     "eraser-square": EraserSquareIcon,
     euro: EuroIcon,
+    "exclamation-mark": ExclamationMarkIcon,
+    exclude: ExcludeIcon,
     exit: ExitIcon,
     explicit: ExplicitIcon,
     export: ExportIcon,
@@ -1634,77 +2214,142 @@ export const iconRegistry: IconRegistry = {
     "expressionless-square": ExpressionlessSquareIcon,
     eye: EyeIcon,
     "eye-closed": EyeClosedIcon,
+    "eye-off": EyeOffIcon,
     "eye-scan": EyeScanIcon,
     "face-scan-circle": FaceScanCircleIcon,
     "face-scan-square": FaceScanSquareIcon,
     "facemask-circle": FacemaskCircleIcon,
     "facemask-square": FacemaskSquareIcon,
+    factory: FactoryIcon,
+    feather: FeatherIcon,
     feed: FeedIcon,
     "ferris-wheel": FerrisWheelIcon,
     figma: FigmaIcon,
-    "figma-file": FigmaFileIcon,
     file: FileIcon,
+    "file-audio": FileAudioIcon,
+    "file-badge": FileBadgeIcon,
+    "file-braces": FileBracesIcon,
+    "file-chart": FileChartIcon,
+    "file-chart-2": FileChart2Icon,
     "file-check": FileCheckIcon,
+    "file-clock": FileClockIcon,
+    "file-cloud": FileCloudIcon,
+    "file-code": FileCodeIcon,
+    "file-cog": FileCogIcon,
     "file-corrupted": FileCorruptedIcon,
     "file-download": FileDownloadIcon,
     "file-favorite": FileFavoriteIcon,
+    "file-figma": FileFigmaIcon,
+    "file-image": FileImageIcon,
     "file-left": FileLeftIcon,
-    "file-remove": FileRemoveIcon,
+    "file-lock": FileLockIcon,
+    "file-minus": FileMinusIcon,
+    "file-pen": FilePenIcon,
+    "file-play": FilePlayIcon,
+    "file-plus": FilePlusIcon,
+    "file-question-mark": FileQuestionMarkIcon,
     "file-right": FileRightIcon,
+    "file-search": FileSearchIcon,
     "file-send": FileSendIcon,
+    "file-signal": FileSignalIcon,
+    "file-sliders": FileSlidersIcon,
     "file-smile": FileSmileIcon,
+    "file-spreadsheet": FileSpreadsheetIcon,
+    "file-stack": FileStackIcon,
+    "file-terminal": FileTerminalIcon,
     "file-text": FileTextIcon,
+    "file-type": FileTypeIcon,
+    "file-user": FileUserIcon,
+    "file-video-camera": FileVideoCameraIcon,
+    "file-warning": FileWarningIcon,
+    "file-x": FileXIcon,
+    "file-zip": FileZipIcon,
     filter: FilterIcon,
+    "filter-x": FilterXIcon,
     filters: FiltersIcon,
+    fingerprint: FingerprintIcon,
     fire: FireIcon,
     "fire-minimalistic": FireMinimalisticIcon,
     "fire-square": FireSquareIcon,
+    fish: FishIcon,
+    "fishing-rod": FishingRodIcon,
     flag: FlagIcon,
     "flag-2": Flag2Icon,
+    "flag-checkered": FlagCheckeredIcon,
+    "flag-off": FlagOffIcon,
     flame: FlameIcon,
     "flash-drive": FlashDriveIcon,
     flashlight: FlashlightIcon,
+    "flashlight-off": FlashlightOffIcon,
     "flashlight-on": FlashlightOnIcon,
+    flask: FlaskIcon,
+    "flat-brush": FlatBrushIcon,
     "flip-horizontal": FlipHorizontalIcon,
     "flip-vertical": FlipVerticalIcon,
     "floor-lamp": FloorLampIcon,
     "floor-lamp-minimalistic": FloorLampMinimalisticIcon,
+    flower: FlowerIcon,
     fog: FogIcon,
     folder: FolderIcon,
     "folder-2": Folder2Icon,
     "folder-check": FolderCheckIcon,
+    "folder-clock": FolderClockIcon,
     "folder-cloud": FolderCloudIcon,
+    "folder-code": FolderCodeIcon,
+    "folder-cog": FolderCogIcon,
+    "folder-dot": FolderDotIcon,
+    "folder-dot-open": FolderDotOpenIcon,
+    "folder-down": FolderDownIcon,
     "folder-error": FolderErrorIcon,
     "folder-favorite-bookmark": FolderFavoriteBookmarkIcon,
     "folder-favorite-star": FolderFavoriteStarIcon,
+    "folder-git": FolderGitIcon,
+    "folder-kanban": FolderKanbanIcon,
+    "folder-lock": FolderLockIcon,
+    "folder-minus": FolderMinusIcon,
     "folder-open": FolderOpenIcon,
+    "folder-output": FolderOutputIcon,
     "folder-path-connect": FolderPathConnectIcon,
+    "folder-pen": FolderPenIcon,
+    "folder-plus": FolderPlusIcon,
+    "folder-search": FolderSearchIcon,
     "folder-security": FolderSecurityIcon,
+    "folder-symlink": FolderSymlinkIcon,
+    "folder-sync": FolderSyncIcon,
+    "folder-tree": FolderTreeIcon,
+    "folder-up": FolderUpIcon,
     "folder-with-files": FolderWithFilesIcon,
+    "folder-x": FolderXIcon,
+    "folder-zip": FolderZipIcon,
+    folders: FoldersIcon,
     football: FootballIcon,
+    footprints: FootprintsIcon,
     forbidden: ForbiddenIcon,
     "forbidden-circle": ForbiddenCircleIcon,
+    "fork-knife": ForkKnifeIcon,
     forward: ForwardIcon,
     "forward-2": Forward2Icon,
     "forward-right": ForwardRightIcon,
     "four-k": FourKIcon,
+    frame: FrameIcon,
     fridge: FridgeIcon,
     fuel: FuelIcon,
     "full-screen": FullScreenIcon,
     "full-screen-circle": FullScreenCircleIcon,
     "full-screen-square": FullScreenSquareIcon,
     gallery: GalleryIcon,
-    "gallery-add": GalleryAddIcon,
     "gallery-check": GalleryCheckIcon,
     "gallery-circle": GalleryCircleIcon,
     "gallery-download": GalleryDownloadIcon,
     "gallery-edit": GalleryEditIcon,
     "gallery-favorite": GalleryFavoriteIcon,
     "gallery-minimalistic": GalleryMinimalisticIcon,
-    "gallery-remove": GalleryRemoveIcon,
+    "gallery-off": GalleryOffIcon,
+    "gallery-plus": GalleryPlusIcon,
     "gallery-round": GalleryRoundIcon,
     "gallery-send": GallerySendIcon,
     "gallery-wide": GalleryWideIcon,
+    "gallery-x": GalleryXIcon,
     gameboy: GameboyIcon,
     gamepad: GamepadIcon,
     "gamepad-charge": GamepadChargeIcon,
@@ -1713,21 +2358,47 @@ export const iconRegistry: IconRegistry = {
     "gamepad-old": GamepadOldIcon,
     garage: GarageIcon,
     "gas-station": GasStationIcon,
+    gavel: GavelIcon,
     ghost: GhostIcon,
     "ghost-smile": GhostSmileIcon,
     gift: GiftIcon,
+    "git-branch": GitBranchIcon,
+    "git-branch-minus": GitBranchMinusIcon,
+    "git-branch-plus": GitBranchPlusIcon,
+    "git-commit": GitCommitIcon,
+    "git-diff": GitDiffIcon,
+    "git-fork": GitForkIcon,
+    "git-graph": GitGraphIcon,
+    "git-merge": GitMergeIcon,
+    "git-pull-request": GitPullRequestIcon,
     glasses: GlassesIcon,
     global: GlobalIcon,
     globe: GlobeIcon,
+    "globe-check": GlobeCheckIcon,
+    "globe-lock": GlobeLockIcon,
+    "globe-off": GlobeOffIcon,
+    "globe-x": GlobeXIcon,
     golf: GolfIcon,
     gps: GpsIcon,
+    gradient: GradientIcon,
     graph: GraphIcon,
     "graph-down": GraphDownIcon,
     "graph-down-new": GraphDownNewIcon,
     "graph-new": GraphNewIcon,
     "graph-new-up": GraphNewUpIcon,
     "graph-up": GraphUpIcon,
+    "grid-2x2": Grid2x2Icon,
+    "grid-2x2-check": Grid2x2CheckIcon,
+    "grid-2x2-plus": Grid2x2PlusIcon,
+    "grid-2x2-x": Grid2x2XIcon,
+    "grid-3x2": Grid3x2Icon,
+    "grid-3x3": Grid3x3Icon,
+    grip: GripIcon,
+    "grip-horizontal": GripHorizontalIcon,
+    "grip-vertical": GripVerticalIcon,
     "hamburger-menu": HamburgerMenuIcon,
+    hand: HandIcon,
+    "hand-grab": HandGrabIcon,
     "hand-heart": HandHeartIcon,
     "hand-money": HandMoneyIcon,
     "hand-pills": HandPillsIcon,
@@ -1748,26 +2419,31 @@ export const iconRegistry: IconRegistry = {
     "heart-angle": HeartAngleIcon,
     "heart-crack": HeartCrackIcon,
     "heart-lock": HeartLockIcon,
+    "heart-minus": HeartMinusIcon,
+    "heart-off": HeartOffIcon,
     "heart-pulse": HeartPulseIcon,
     "heart-pulse-2": HeartPulse2Icon,
     "heart-shine": HeartShineIcon,
     "heart-unlock": HeartUnlockIcon,
+    "heart-x": HeartXIcon,
     hearts: HeartsIcon,
     help: HelpIcon,
     "high-definition": HighDefinitionIcon,
     "high-quality": HighQualityIcon,
+    highlighter: HighlighterIcon,
     hiking: HikingIcon,
     "hiking-minimalistic": HikingMinimalisticIcon,
     "hiking-round": HikingRoundIcon,
     history: HistoryIcon,
     "history-2": History2Icon,
     "history-3": History3Icon,
+    hockey: HockeyIcon,
     home: HomeIcon,
     "home-2": Home2Icon,
-    "home-add": HomeAddIcon,
     "home-add-angle": HomeAddAngleIcon,
     "home-angle": HomeAngleIcon,
     "home-angle-2": HomeAngle2Icon,
+    "home-plus": HomePlusIcon,
     "home-smile": HomeSmileIcon,
     "home-smile-angle": HomeSmileAngleIcon,
     "home-wi-fi": HomeWiFiIcon,
@@ -1777,6 +2453,7 @@ export const iconRegistry: IconRegistry = {
     "hourglass-line": HourglassLineIcon,
     house: HouseIcon,
     "i-phone": IPhoneIcon,
+    "ice-cream-cone": IceCreamConeIcon,
     import: ImportIcon,
     inbox: InboxIcon,
     "inbox-archive": InboxArchiveIcon,
@@ -1790,8 +2467,16 @@ export const iconRegistry: IconRegistry = {
     infinite: InfiniteIcon,
     "info-circle": InfoCircleIcon,
     "info-square": InfoSquareIcon,
+    intersect: IntersectIcon,
+    "intersect-minimalistic": IntersectMinimalisticIcon,
     "jar-of-pills": JarOfPillsIcon,
     "jar-of-pills-2": JarOfPills2Icon,
+    "jump-rope": JumpRopeIcon,
+    "justice-scale": JusticeScaleIcon,
+    kanban: KanbanIcon,
+    "kanban-square": KanbanSquareIcon,
+    kayak: KayakIcon,
+    kettlebell: KettlebellIcon,
     key: KeyIcon,
     "key-minimalistic": KeyMinimalisticIcon,
     "key-minimalistic-2": KeyMinimalistic2Icon,
@@ -1801,6 +2486,7 @@ export const iconRegistry: IconRegistry = {
     "key-square": KeySquareIcon,
     "key-square-2": KeySquare2Icon,
     keyboard: KeyboardIcon,
+    "keyboard-off": KeyboardOffIcon,
     "kick-scooter": KickScooterIcon,
     ladle: LadleIcon,
     lamp: LampIcon,
@@ -1808,8 +2494,16 @@ export const iconRegistry: IconRegistry = {
     "laptop-2": Laptop2Icon,
     "laptop-3": Laptop3Icon,
     "laptop-minimalistic": LaptopMinimalisticIcon,
+    "layer-arrow-down": LayerArrowDownIcon,
+    "layer-arrow-up": LayerArrowUpIcon,
     layers: LayersIcon,
+    "layers-arrow-down": LayersArrowDownIcon,
+    "layers-arrow-up": LayersArrowUpIcon,
     "layers-minimalistic": LayersMinimalisticIcon,
+    "layers-minus": LayersMinusIcon,
+    "layers-plus": LayersPlusIcon,
+    "layout-freeform": LayoutFreeformIcon,
+    "layout-list": LayoutListIcon,
     leaf: LeafIcon,
     letter: LetterIcon,
     "letter-opened": LetterOpenedIcon,
@@ -1818,6 +2512,7 @@ export const iconRegistry: IconRegistry = {
     lightbulb: LightbulbIcon,
     "lightbulb-bolt": LightbulbBoltIcon,
     "lightbulb-minimalistic": LightbulbMinimalisticIcon,
+    "lightbulb-off": LightbulbOffIcon,
     lightning: LightningIcon,
     like: LikeIcon,
     link: LinkIcon,
@@ -1834,15 +2529,28 @@ export const iconRegistry: IconRegistry = {
     "list-arrow-up-minimalistic": ListArrowUpMinimalisticIcon,
     "list-check": ListCheckIcon,
     "list-check-minimalistic": ListCheckMinimalisticIcon,
-    "list-cross": ListCrossIcon,
+    "list-collapse": ListCollapseIcon,
+    "list-collapse-minimalistic": ListCollapseMinimalisticIcon,
     "list-cross-minimalistic": ListCrossMinimalisticIcon,
     "list-down": ListDownIcon,
     "list-down-minimalistic": ListDownMinimalisticIcon,
     "list-heart": ListHeartIcon,
     "list-heart-minimalistic": ListHeartMinimalisticIcon,
+    "list-indent-decrease": ListIndentDecreaseIcon,
+    "list-indent-increase": ListIndentIncreaseIcon,
+    "list-minus": ListMinusIcon,
+    "list-minus-minimalistic": ListMinusMinimalisticIcon,
+    "list-ordered": ListOrderedIcon,
+    "list-ordered-minimalistic": ListOrderedMinimalisticIcon,
+    "list-plus": ListPlusIcon,
+    "list-plus-minimalistic": ListPlusMinimalisticIcon,
+    "list-unordered": ListUnorderedIcon,
+    "list-unordered-minimalistic": ListUnorderedMinimalisticIcon,
     "list-up": ListUpIcon,
     "list-up-minimalistic": ListUpMinimalisticIcon,
     "list-vertical": ListVerticalIcon,
+    "list-x": ListXIcon,
+    loader: LoaderIcon,
     lock: LockIcon,
     "lock-keyhole": LockKeyholeIcon,
     "lock-keyhole-minimalistic": LockKeyholeMinimalisticIcon,
@@ -1864,6 +2572,9 @@ export const iconRegistry: IconRegistry = {
     "magnet-wave": MagnetWaveIcon,
     magnifier: MagnifierIcon,
     "magnifier-bug": MagnifierBugIcon,
+    "magnifier-check": MagnifierCheckIcon,
+    "magnifier-slash": MagnifierSlashIcon,
+    "magnifier-x": MagnifierXIcon,
     "magnifier-zoom-in": MagnifierZoomInIcon,
     "magnifier-zoom-out": MagnifierZoomOutIcon,
     mailbox: MailboxIcon,
@@ -1873,11 +2584,14 @@ export const iconRegistry: IconRegistry = {
     "map-arrow-right": MapArrowRightIcon,
     "map-arrow-square": MapArrowSquareIcon,
     "map-arrow-up": MapArrowUpIcon,
+    "map-minus": MapMinusIcon,
+    "map-plus": MapPlusIcon,
     "map-point": MapPointIcon,
-    "map-point-add": MapPointAddIcon,
     "map-point-favorite": MapPointFavoriteIcon,
     "map-point-hospital": MapPointHospitalIcon,
-    "map-point-remove": MapPointRemoveIcon,
+    "map-point-minus": MapPointMinusIcon,
+    "map-point-off": MapPointOffIcon,
+    "map-point-plus": MapPointPlusIcon,
     "map-point-rotate": MapPointRotateIcon,
     "map-point-school": MapPointSchoolIcon,
     "map-point-search": MapPointSearchIcon,
@@ -1899,18 +2613,29 @@ export const iconRegistry: IconRegistry = {
     "medical-kit": MedicalKitIcon,
     meditation: MeditationIcon,
     "meditation-round": MeditationRoundIcon,
+    megaphone: MegaphoneIcon,
+    "megaphone-off": MegaphoneOffIcon,
     men: MenIcon,
     "mention-circle": MentionCircleIcon,
     "mention-square": MentionSquareIcon,
     "menu-dots": MenuDotsIcon,
     "menu-dots-circle": MenuDotsCircleIcon,
     "menu-dots-square": MenuDotsSquareIcon,
+    "menu-dots-vertical": MenuDotsVerticalIcon,
     microphone: MicrophoneIcon,
     "microphone-2": Microphone2Icon,
+    "microphone-2-off": Microphone2OffIcon,
     "microphone-3": Microphone3Icon,
+    "microphone-3-off": Microphone3OffIcon,
     "microphone-large": MicrophoneLargeIcon,
+    "microphone-large-off": MicrophoneLargeOffIcon,
+    "microphone-off": MicrophoneOffIcon,
+    microscope: MicroscopeIcon,
     "minimalistic-magnifier": MinimalisticMagnifierIcon,
     "minimalistic-magnifier-bug": MinimalisticMagnifierBugIcon,
+    "minimalistic-magnifier-check": MinimalisticMagnifierCheckIcon,
+    "minimalistic-magnifier-slash": MinimalisticMagnifierSlashIcon,
+    "minimalistic-magnifier-x": MinimalisticMagnifierXIcon,
     "minimalistic-magnifier-zoom-in": MinimalisticMagnifierZoomInIcon,
     "minimalistic-magnifier-zoom-out": MinimalisticMagnifierZoomOutIcon,
     minimize: MinimizeIcon,
@@ -1918,6 +2643,7 @@ export const iconRegistry: IconRegistry = {
     "minimize-square-2": MinimizeSquare2Icon,
     "minimize-square-3": MinimizeSquare3Icon,
     "minimize-square-minimalistic": MinimizeSquareMinimalisticIcon,
+    minus: MinusIcon,
     "minus-circle": MinusCircleIcon,
     "minus-square": MinusSquareIcon,
     mirror: MirrorIcon,
@@ -1928,15 +2654,27 @@ export const iconRegistry: IconRegistry = {
     "money-roll": MoneyRollIcon,
     monitor: MonitorIcon,
     "monitor-camera": MonitorCameraIcon,
+    "monitor-check": MonitorCheckIcon,
+    "monitor-cog": MonitorCogIcon,
+    "monitor-off": MonitorOffIcon,
     "monitor-smartphone": MonitorSmartphoneIcon,
+    "monitor-x": MonitorXIcon,
     moon: MoonIcon,
     "moon-fog": MoonFogIcon,
     "moon-sleep": MoonSleepIcon,
     "moon-stars": MoonStarsIcon,
+    mountains: MountainsIcon,
     mouse: MouseIcon,
     "mouse-circle": MouseCircleIcon,
     "mouse-minimalistic": MouseMinimalisticIcon,
+    "mouse-off": MouseOffIcon,
+    move: MoveIcon,
+    "move-3d": Move3dIcon,
+    "move-circle": MoveCircleIcon,
+    "move-horizontal": MoveHorizontalIcon,
+    "move-square": MoveSquareIcon,
     "move-to-folder": MoveToFolderIcon,
+    "move-vertical": MoveVerticalIcon,
     mug: MugIcon,
     "multiple-forward-left": MultipleForwardLeftIcon,
     "multiple-forward-right": MultipleForwardRightIcon,
@@ -1950,6 +2688,7 @@ export const iconRegistry: IconRegistry = {
     "music-note-slider-2": MusicNoteSlider2Icon,
     "music-notes": MusicNotesIcon,
     muted: MutedIcon,
+    "noise-square": NoiseSquareIcon,
     notebook: NotebookIcon,
     "notebook-2": Notebook2Icon,
     "notebook-bookmark": NotebookBookmarkIcon,
@@ -1957,26 +2696,49 @@ export const iconRegistry: IconRegistry = {
     "notebook-square": NotebookSquareIcon,
     notes: NotesIcon,
     "notes-minimalistic": NotesMinimalisticIcon,
-    "notification-lines-remove": NotificationLinesRemoveIcon,
-    "notification-remove": NotificationRemoveIcon,
+    "notification-lines-x": NotificationLinesXIcon,
     "notification-unread": NotificationUnreadIcon,
     "notification-unread-lines": NotificationUnreadLinesIcon,
+    "notification-x": NotificationXIcon,
     "object-scan": ObjectScanIcon,
+    opacity: OpacityIcon,
     "outgoing-call": OutgoingCallIcon,
     "outgoing-call-rounded": OutgoingCallRoundedIcon,
     "oven-mitts": OvenMittsIcon,
     "oven-mitts-minimalistic": OvenMittsMinimalisticIcon,
+    owl: OwlIcon,
+    "paint-brush": PaintBrushIcon,
+    "paint-bucket": PaintBucketIcon,
     "paint-roller": PaintRollerIcon,
     palette: PaletteIcon,
     "palette-2": Palette2Icon,
     "palette-round": PaletteRoundIcon,
+    "panel-bottom": PanelBottomIcon,
+    "panel-bottom-close": PanelBottomCloseIcon,
+    "panel-bottom-open": PanelBottomOpenIcon,
+    "panel-left": PanelLeftIcon,
+    "panel-left-close": PanelLeftCloseIcon,
+    "panel-left-open": PanelLeftOpenIcon,
+    "panel-right": PanelRightIcon,
+    "panel-right-close": PanelRightCloseIcon,
+    "panel-right-open": PanelRightOpenIcon,
+    "panel-text-right": PanelTextRightIcon,
+    "panel-top": PanelTopIcon,
+    "panel-top-close": PanelTopCloseIcon,
+    "panel-top-open": PanelTopOpenIcon,
+    "panels-bottom-left": PanelsBottomLeftIcon,
+    "panels-bottom-right": PanelsBottomRightIcon,
+    "panels-top-left": PanelsTopLeftIcon,
+    "panels-top-right": PanelsTopRightIcon,
     panorama: PanoramaIcon,
     "paper-bin": PaperBinIcon,
     paperclip: PaperclipIcon,
     "paperclip-2": Paperclip2Icon,
     "paperclip-rounded": PaperclipRoundedIcon,
     "paperclip-rounded-2": PaperclipRounded2Icon,
+    paragraph: ParagraphIcon,
     "paragraph-spacing": ParagraphSpacingIcon,
+    parentheses: ParenthesesIcon,
     passport: PassportIcon,
     "passport-minimalistic": PassportMinimalisticIcon,
     password: PasswordIcon,
@@ -1985,11 +2747,15 @@ export const iconRegistry: IconRegistry = {
     pause: PauseIcon,
     "pause-circle": PauseCircleIcon,
     paw: PawIcon,
+    "paw-print": PawPrintIcon,
     pen: PenIcon,
     "pen-2": Pen2Icon,
     "pen-new-round": PenNewRoundIcon,
     "pen-new-square": PenNewSquareIcon,
+    "pen-off": PenOffIcon,
+    "pen-tool": PenToolIcon,
     "people-nearby": PeopleNearbyIcon,
+    percent: PercentIcon,
     perfume: PerfumeIcon,
     phone: PhoneIcon,
     "phone-calling": PhoneCallingIcon,
@@ -1998,6 +2764,7 @@ export const iconRegistry: IconRegistry = {
     "pie-chart": PieChartIcon,
     "pie-chart-2": PieChart2Icon,
     "pie-chart-3": PieChart3Icon,
+    "piggy-bank": PiggyBankIcon,
     pill: PillIcon,
     pills: PillsIcon,
     "pills-2": Pills2Icon,
@@ -2005,9 +2772,12 @@ export const iconRegistry: IconRegistry = {
     pin: PinIcon,
     "pin-circle": PinCircleIcon,
     "pin-list": PinListIcon,
+    "pin-off": PinOffIcon,
+    "ping-pong": PingPongIcon,
     pip: PipIcon,
     "pip-2": Pip2Icon,
     pipette: PipetteIcon,
+    pizza: PizzaIcon,
     plane: PlaneIcon,
     "plane-2": Plane2Icon,
     "plane-3": Plane3Icon,
@@ -2025,6 +2795,7 @@ export const iconRegistry: IconRegistry = {
     "playlist-minimalistic": PlaylistMinimalisticIcon,
     "playlist-minimalistic-2": PlaylistMinimalistic2Icon,
     "playlist-minimalistic-3": PlaylistMinimalistic3Icon,
+    plug: PlugIcon,
     "plug-circle": PlugCircleIcon,
     "plus-minus": PlusMinusIcon,
     podcast: PodcastIcon,
@@ -2032,27 +2803,37 @@ export const iconRegistry: IconRegistry = {
     "point-on-map-perspective": PointOnMapPerspectiveIcon,
     "posts-carousel-horizontal": PostsCarouselHorizontalIcon,
     "posts-carousel-vertical": PostsCarouselVerticalIcon,
+    pound: PoundIcon,
     power: PowerIcon,
     "presentation-graph": PresentationGraphIcon,
     printer: PrinterIcon,
     "printer-2": Printer2Icon,
+    "printer-check": PrinterCheckIcon,
     "printer-minimalistic": PrinterMinimalisticIcon,
+    "printer-x": PrinterXIcon,
     programming: ProgrammingIcon,
     projector: ProjectorIcon,
     pulse: PulseIcon,
     "pulse-2": Pulse2Icon,
+    puzzle: PuzzleIcon,
     "qr-code": QrCodeIcon,
     "question-circle": QuestionCircleIcon,
+    "question-mark": QuestionMarkIcon,
     "question-square": QuestionSquareIcon,
     "quit-full-screen": QuitFullScreenIcon,
     "quit-full-screen-circle": QuitFullScreenCircleIcon,
     "quit-full-screen-square": QuitFullScreenSquareIcon,
     "quit-pip": QuitPipIcon,
+    quote: QuoteIcon,
+    "quote-circle": QuoteCircleIcon,
+    "quote-square": QuoteSquareIcon,
+    rabbit: RabbitIcon,
     radar: RadarIcon,
     "radar-2": Radar2Icon,
     "radial-blur": RadialBlurIcon,
     radio: RadioIcon,
     "radio-minimalistic": RadioMinimalisticIcon,
+    "radio-off": RadioOffIcon,
     ranking: RankingIcon,
     "receive-square": ReceiveSquareIcon,
     "receive-twice-square": ReceiveTwiceSquareIcon,
@@ -2061,10 +2842,12 @@ export const iconRegistry: IconRegistry = {
     "record-circle": RecordCircleIcon,
     "record-minimalistic": RecordMinimalisticIcon,
     "record-square": RecordSquareIcon,
+    rectangle: RectangleIcon,
     reel: ReelIcon,
     "reel-2": Reel2Icon,
     refresh: RefreshIcon,
     "refresh-circle": RefreshCircleIcon,
+    "refresh-off": RefreshOffIcon,
     "refresh-square": RefreshSquareIcon,
     "remote-controller": RemoteControllerIcon,
     "remote-controller-2": RemoteController2Icon,
@@ -2073,18 +2856,24 @@ export const iconRegistry: IconRegistry = {
     reorder: ReorderIcon,
     "reorder-2": Reorder2Icon,
     repeat: RepeatIcon,
+    "repeat-off": RepeatOffIcon,
     "repeat-one": RepeatOneIcon,
     "repeat-one-minimalistic": RepeatOneMinimalisticIcon,
     reply: ReplyIcon,
     "reply-2": Reply2Icon,
     restart: RestartIcon,
     "restart-circle": RestartCircleIcon,
+    "restart-off": RestartOffIcon,
     "restart-square": RestartSquareIcon,
     revote: RevoteIcon,
     "rewind-10-seconds-back": Rewind10SecondsBackIcon,
     "rewind-10-seconds-forward": Rewind10SecondsForwardIcon,
     "rewind-15-seconds-back": Rewind15SecondsBackIcon,
     "rewind-15-seconds-forward": Rewind15SecondsForwardIcon,
+    "rewind-20-seconds-back": Rewind20SecondsBackIcon,
+    "rewind-20-seconds-forward": Rewind20SecondsForwardIcon,
+    "rewind-30-seconds-back": Rewind30SecondsBackIcon,
+    "rewind-30-seconds-forward": Rewind30SecondsForwardIcon,
     "rewind-5-seconds-back": Rewind5SecondsBackIcon,
     "rewind-5-seconds-forward": Rewind5SecondsForwardIcon,
     "rewind-back": RewindBackIcon,
@@ -2094,6 +2883,10 @@ export const iconRegistry: IconRegistry = {
     rocket: RocketIcon,
     "rocket-2": Rocket2Icon,
     "rolling-pin": RollingPinIcon,
+    "rotate-anticlockwise": RotateAnticlockwiseIcon,
+    "rotate-anticlockwise-2": RotateAnticlockwise2Icon,
+    "rotate-clockwise": RotateClockwiseIcon,
+    "rotate-clockwise-2": RotateClockwise2Icon,
     "round-alt-arrow-down": RoundAltArrowDownIcon,
     "round-alt-arrow-left": RoundAltArrowLeftIcon,
     "round-alt-arrow-right": RoundAltArrowRightIcon,
@@ -2118,12 +2911,20 @@ export const iconRegistry: IconRegistry = {
     "round-transfer-vertical": RoundTransferVerticalIcon,
     "rounded-magnifier": RoundedMagnifierIcon,
     "rounded-magnifier-bug": RoundedMagnifierBugIcon,
+    "rounded-magnifier-check": RoundedMagnifierCheckIcon,
+    "rounded-magnifier-slash": RoundedMagnifierSlashIcon,
+    "rounded-magnifier-x": RoundedMagnifierXIcon,
     "rounded-magnifier-zoom-in": RoundedMagnifierZoomInIcon,
     "rounded-magnifier-zoom-out": RoundedMagnifierZoomOutIcon,
     route: RouteIcon,
+    "route-off": RouteOffIcon,
     routing: RoutingIcon,
     "routing-2": Routing2Icon,
     "routing-3": Routing3Icon,
+    "rows-2": Rows2Icon,
+    "rows-3": Rows3Icon,
+    "rows-4": Rows4Icon,
+    rss: RssIcon,
     ruble: RubleIcon,
     rugby: RugbyIcon,
     ruler: RulerIcon,
@@ -2133,6 +2934,7 @@ export const iconRegistry: IconRegistry = {
     running: RunningIcon,
     "running-2": Running2Icon,
     "running-round": RunningRoundIcon,
+    rupee: RupeeIcon,
     "sad-circle": SadCircleIcon,
     "sad-square": SadSquareIcon,
     "safe-2": Safe2Icon,
@@ -2149,43 +2951,62 @@ export const iconRegistry: IconRegistry = {
     "scissors-square": ScissorsSquareIcon,
     scooter: ScooterIcon,
     "screen-share": ScreenShareIcon,
+    "screen-share-off": ScreenShareOffIcon,
     screencast: ScreencastIcon,
     "screencast-2": Screencast2Icon,
     "sd-card": SdCardIcon,
+    selection: SelectionIcon,
     "send-square": SendSquareIcon,
     "send-twice-square": SendTwiceSquareIcon,
+    "separator-horizontal": SeparatorHorizontalIcon,
+    "separator-vertical": SeparatorVerticalIcon,
     server: ServerIcon,
     "server-2": Server2Icon,
+    "server-check": ServerCheckIcon,
+    "server-cog": ServerCogIcon,
     "server-minimalistic": ServerMinimalisticIcon,
+    "server-off": ServerOffIcon,
     "server-path": ServerPathIcon,
+    "server-plus": ServerPlusIcon,
     "server-square": ServerSquareIcon,
     "server-square-cloud": ServerSquareCloudIcon,
     "server-square-update": ServerSquareUpdateIcon,
+    "server-x": ServerXIcon,
     settings: SettingsIcon,
     "settings-minimalistic": SettingsMinimalisticIcon,
+    shadow: ShadowIcon,
+    "shape-rotate": ShapeRotateIcon,
     share: ShareIcon,
     "share-circle": ShareCircleIcon,
+    sheet: SheetIcon,
     shield: ShieldIcon,
     "shield-check": ShieldCheckIcon,
-    "shield-cross": ShieldCrossIcon,
+    "shield-cog": ShieldCogIcon,
     "shield-keyhole": ShieldKeyholeIcon,
     "shield-keyhole-minimalistic": ShieldKeyholeMinimalisticIcon,
+    "shield-lock": ShieldLockIcon,
     "shield-minimalistic": ShieldMinimalisticIcon,
     "shield-minus": ShieldMinusIcon,
     "shield-network": ShieldNetworkIcon,
+    "shield-off": ShieldOffIcon,
     "shield-plus": ShieldPlusIcon,
     "shield-star": ShieldStarIcon,
     "shield-up": ShieldUpIcon,
     "shield-user": ShieldUserIcon,
     "shield-warning": ShieldWarningIcon,
+    "shield-x": ShieldXIcon,
+    ship: ShipIcon,
     "shock-absorber": ShockAbsorberIcon,
     shop: ShopIcon,
     "shop-2": Shop2Icon,
     "shop-minimalistic": ShopMinimalisticIcon,
     shuffle: ShuffleIcon,
-    sidebar: SidebarIcon,
     "sidebar-code": SidebarCodeIcon,
-    "sidebar-minimalistic": SidebarMinimalisticIcon,
+    signal: SignalIcon,
+    "signal-high": SignalHighIcon,
+    "signal-low": SignalLowIcon,
+    "signal-medium": SignalMediumIcon,
+    "signal-zero": SignalZeroIcon,
     signpost: SignpostIcon,
     "signpost-2": Signpost2Icon,
     "sim-card": SimCardIcon,
@@ -2196,9 +3017,11 @@ export const iconRegistry: IconRegistry = {
     skateboard: SkateboardIcon,
     skateboarding: SkateboardingIcon,
     "skateboarding-round": SkateboardingRoundIcon,
+    skiing: SkiingIcon,
     "skip-next": SkipNextIcon,
     "skip-previous": SkipPreviousIcon,
     skirt: SkirtIcon,
+    skull: SkullIcon,
     "slash-circle": SlashCircleIcon,
     "slash-square": SlashSquareIcon,
     sledgehammer: SledgehammerIcon,
@@ -2225,6 +3048,7 @@ export const iconRegistry: IconRegistry = {
     "smartphone-vibration": SmartphoneVibrationIcon,
     "smile-circle": SmileCircleIcon,
     "smile-square": SmileSquareIcon,
+    snail: SnailIcon,
     snowflake: SnowflakeIcon,
     socket: SocketIcon,
     sofa: SofaIcon,
@@ -2240,12 +3064,16 @@ export const iconRegistry: IconRegistry = {
     soundwave: SoundwaveIcon,
     "soundwave-circle": SoundwaveCircleIcon,
     "soundwave-square": SoundwaveSquareIcon,
+    sparkles: SparklesIcon,
     speaker: SpeakerIcon,
     "speaker-minimalistic": SpeakerMinimalisticIcon,
     "special-effects": SpecialEffectsIcon,
     "speedometer-low": SpeedometerLowIcon,
     "speedometer-max": SpeedometerMaxIcon,
     "speedometer-middle": SpeedometerMiddleIcon,
+    "sport-field": SportFieldIcon,
+    "sport-shoe": SportShoeIcon,
+    sprout: SproutIcon,
     "square-academic-cap": SquareAcademicCapIcon,
     "square-academic-cap-2": SquareAcademicCap2Icon,
     "square-alt-arrow-down": SquareAltArrowDownIcon,
@@ -2262,6 +3090,9 @@ export const iconRegistry: IconRegistry = {
     "square-arrow-up": SquareArrowUpIcon,
     "square-bottom-down": SquareBottomDownIcon,
     "square-bottom-up": SquareBottomUpIcon,
+    "square-dashed": SquareDashedIcon,
+    "square-dot": SquareDotIcon,
+    "square-dot-dashed": SquareDotDashedIcon,
     "square-double-alt-arrow-down": SquareDoubleAltArrowDownIcon,
     "square-double-alt-arrow-left": SquareDoubleAltArrowLeftIcon,
     "square-double-alt-arrow-right": SquareDoubleAltArrowRightIcon,
@@ -2274,20 +3105,27 @@ export const iconRegistry: IconRegistry = {
     "square-top-up": SquareTopUpIcon,
     "square-transfer-horizontal": SquareTransferHorizontalIcon,
     "square-transfer-vertical": SquareTransferVerticalIcon,
+    squirrel: SquirrelIcon,
     "ssd-round": SsdRoundIcon,
     "ssd-square": SsdSquareIcon,
     star: StarIcon,
     "star-2": Star2Icon,
     "star-angle": StarAngleIcon,
+    "star-check": StarCheckIcon,
     "star-circle": StarCircleIcon,
     "star-fall": StarFallIcon,
     "star-fall-2": StarFall2Icon,
     "star-fall-minimalistic": StarFallMinimalisticIcon,
     "star-fall-minimalistic-2": StarFallMinimalistic2Icon,
+    "star-half": StarHalfIcon,
+    "star-minus": StarMinusIcon,
+    "star-off": StarOffIcon,
+    "star-plus": StarPlusIcon,
     "star-rainbow": StarRainbowIcon,
     "star-ring": StarRingIcon,
     "star-rings": StarRingsIcon,
     "star-shine": StarShineIcon,
+    "star-x": StarXIcon,
     stars: StarsIcon,
     "stars-2": Stars2Icon,
     "stars-line": StarsLineIcon,
@@ -2312,7 +3150,10 @@ export const iconRegistry: IconRegistry = {
     stretching: StretchingIcon,
     "stretching-round": StretchingRoundIcon,
     structure: StructureIcon,
+    subscript: SubscriptIcon,
     subtitles: SubtitlesIcon,
+    subtract: SubtractIcon,
+    "subtract-minimalistic": SubtractMinimalisticIcon,
     suitcase: SuitcaseIcon,
     "suitcase-lines": SuitcaseLinesIcon,
     "suitcase-tag": SuitcaseTagIcon,
@@ -2321,24 +3162,39 @@ export const iconRegistry: IconRegistry = {
     "sun-fog": SunFogIcon,
     sunrise: SunriseIcon,
     sunset: SunsetIcon,
+    superscript: SuperscriptIcon,
     suspension: SuspensionIcon,
     "suspension-bolt": SuspensionBoltIcon,
     "suspension-cross": SuspensionCrossIcon,
     swimming: SwimmingIcon,
+    "swimming-pool": SwimmingPoolIcon,
     syringe: SyringeIcon,
     "t-shirt": TShirtIcon,
+    table: TableIcon,
+    "table-cells-merge": TableCellsMergeIcon,
+    "table-cells-split": TableCellsSplitIcon,
+    "table-columns-split": TableColumnsSplitIcon,
+    "table-minimalistic": TableMinimalisticIcon,
+    "table-properties": TablePropertiesIcon,
+    "table-rows-split": TableRowsSplitIcon,
     tablet: TabletIcon,
     tag: TagIcon,
     "tag-horizontal": TagHorizontalIcon,
+    "tag-plus": TagPlusIcon,
     "tag-price": TagPriceIcon,
+    "tag-x": TagXIcon,
     target: TargetIcon,
     "tea-cup": TeaCupIcon,
     telescope: TelescopeIcon,
     temperature: TemperatureIcon,
     tennis: TennisIcon,
     "tennis-2": Tennis2Icon,
+    "tennis-racket": TennisRacketIcon,
     "test-tube": TestTubeIcon,
     "test-tube-minimalistic": TestTubeMinimalisticIcon,
+    "text-align-center": TextAlignCenterIcon,
+    "text-align-left": TextAlignLeftIcon,
+    "text-align-right": TextAlignRightIcon,
     "text-bold": TextBoldIcon,
     "text-bold-circle": TextBoldCircleIcon,
     "text-bold-square": TextBoldSquareIcon,
@@ -2349,6 +3205,7 @@ export const iconRegistry: IconRegistry = {
     "text-field": TextFieldIcon,
     "text-field-focus": TextFieldFocusIcon,
     "text-format": TextFormatIcon,
+    "text-heading": TextHeadingIcon,
     "text-italic": TextItalicIcon,
     "text-italic-circle": TextItalicCircleIcon,
     "text-italic-square": TextItalicSquareIcon,
@@ -2360,10 +3217,17 @@ export const iconRegistry: IconRegistry = {
     "text-underline-cross": TextUnderlineCrossIcon,
     thermometer: ThermometerIcon,
     "three-squares": ThreeSquaresIcon,
-    "ticker-star": TickerStarIcon,
     ticket: TicketIcon,
+    "ticket-check": TicketCheckIcon,
+    "ticket-minus": TicketMinusIcon,
+    "ticket-plus": TicketPlusIcon,
     "ticket-sale": TicketSaleIcon,
+    "ticket-star": TicketStarIcon,
+    "ticket-x": TicketXIcon,
     "to-pip": ToPipIcon,
+    "toggle-left": ToggleLeftIcon,
+    "toggle-right": ToggleRightIcon,
+    toolbox: ToolboxIcon,
     tornado: TornadoIcon,
     "tornado-small": TornadoSmallIcon,
     traffic: TrafficIcon,
@@ -2371,6 +3235,7 @@ export const iconRegistry: IconRegistry = {
     tram: TramIcon,
     "transfer-horizontal": TransferHorizontalIcon,
     "transfer-vertical": TransferVerticalIcon,
+    translate: TranslateIcon,
     translation: TranslationIcon,
     "translation-2": Translation2Icon,
     transmission: TransmissionIcon,
@@ -2382,6 +3247,8 @@ export const iconRegistry: IconRegistry = {
     "trash-bin-trash": TrashBinTrashIcon,
     treadmill: TreadmillIcon,
     "treadmill-round": TreadmillRoundIcon,
+    tree: TreeIcon,
+    truck: TruckIcon,
     tuning: TuningIcon,
     "tuning-2": Tuning2Icon,
     "tuning-3": Tuning3Icon,
@@ -2391,11 +3258,13 @@ export const iconRegistry: IconRegistry = {
     turntable: TurntableIcon,
     "turntable-minimalistic": TurntableMinimalisticIcon,
     "turntable-music-note": TurntableMusicNoteIcon,
+    turtle: TurtleIcon,
     tv: TvIcon,
     ufo: UfoIcon,
     "ufo-2": Ufo2Icon,
     "ufo-3": Ufo3Icon,
     umbrella: UmbrellaIcon,
+    "umbrella-off": UmbrellaOffIcon,
     "undo-left": UndoLeftIcon,
     "undo-left-round": UndoLeftRoundIcon,
     "undo-left-round-square": UndoLeftRoundSquareIcon,
@@ -2404,6 +3273,7 @@ export const iconRegistry: IconRegistry = {
     "undo-right-round": UndoRightRoundIcon,
     "undo-right-round-square": UndoRightRoundSquareIcon,
     "undo-right-square": UndoRightSquareIcon,
+    union: UnionIcon,
     unlink: UnlinkIcon,
     "unlink-minimalistic": UnlinkMinimalisticIcon,
     unread: UnreadIcon,
@@ -2422,23 +3292,29 @@ export const iconRegistry: IconRegistry = {
     "user-check": UserCheckIcon,
     "user-check-rounded": UserCheckRoundedIcon,
     "user-circle": UserCircleIcon,
-    "user-cross": UserCrossIcon,
+    "user-cog": UserCogIcon,
     "user-cross-rounded": UserCrossRoundedIcon,
     "user-hand-up": UserHandUpIcon,
     "user-hands": UserHandsIcon,
     "user-heart": UserHeartIcon,
     "user-heart-rounded": UserHeartRoundedIcon,
     "user-id": UserIdIcon,
+    "user-lock": UserLockIcon,
     "user-minus": UserMinusIcon,
     "user-minus-rounded": UserMinusRoundedIcon,
+    "user-pen": UserPenIcon,
     "user-plus": UserPlusIcon,
     "user-plus-rounded": UserPlusRoundedIcon,
     "user-rounded": UserRoundedIcon,
+    "user-search": UserSearchIcon,
     "user-speak": UserSpeakIcon,
     "user-speak-rounded": UserSpeakRoundedIcon,
+    "user-x": UserXIcon,
     "users-group-rounded": UsersGroupRoundedIcon,
     "users-group-two-rounded": UsersGroupTwoRoundedIcon,
     vanity: VanityIcon,
+    "variable-brackets": VariableBracketsIcon,
+    "variable-square": VariableSquareIcon,
     "verified-check": VerifiedCheckIcon,
     "video-frame": VideoFrameIcon,
     "video-frame-2": VideoFrame2Icon,
@@ -2449,7 +3325,8 @@ export const iconRegistry: IconRegistry = {
     "video-frame-replace": VideoFrameReplaceIcon,
     "video-library": VideoLibraryIcon,
     videocamera: VideocameraIcon,
-    "videocamera-add": VideocameraAddIcon,
+    "videocamera-off": VideocameraOffIcon,
+    "videocamera-plus": VideocameraPlusIcon,
     "videocamera-record": VideocameraRecordIcon,
     vinyl: VinylIcon,
     "vinyl-record": VinylRecordIcon,
@@ -2457,9 +3334,9 @@ export const iconRegistry: IconRegistry = {
     volleyball: VolleyballIcon,
     "volleyball-2": Volleyball2Icon,
     volume: VolumeIcon,
-    "volume-cross": VolumeCrossIcon,
     "volume-knob": VolumeKnobIcon,
     "volume-loud": VolumeLoudIcon,
+    "volume-off": VolumeOffIcon,
     "volume-small": VolumeSmallIcon,
     walking: WalkingIcon,
     "walking-round": WalkingRoundIcon,
@@ -2467,6 +3344,7 @@ export const iconRegistry: IconRegistry = {
     "wallet-2": Wallet2Icon,
     "wallet-money": WalletMoneyIcon,
     wallpaper: WallpaperIcon,
+    warp: WarpIcon,
     "washing-machine": WashingMachineIcon,
     "washing-machine-minimalistic": WashingMachineMinimalisticIcon,
     "watch-round": WatchRoundIcon,
@@ -2477,19 +3355,29 @@ export const iconRegistry: IconRegistry = {
     "water-sun": WaterSunIcon,
     waterdrop: WaterdropIcon,
     waterdrops: WaterdropsIcon,
+    webcam: WebcamIcon,
+    "webcam-off": WebcamOffIcon,
     wheel: WheelIcon,
     "wheel-angle": WheelAngleIcon,
     whisk: WhiskIcon,
+    whistle: WhistleIcon,
+    "wi-fi": WiFiIcon,
+    "wi-fi-cog": WiFiCogIcon,
+    "wi-fi-high": WiFiHighIcon,
+    "wi-fi-low": WiFiLowIcon,
+    "wi-fi-none": WiFiNoneIcon,
+    "wi-fi-off": WiFiOffIcon,
     "wi-fi-router": WiFiRouterIcon,
     "wi-fi-router-minimalistic": WiFiRouterMinimalisticIcon,
     "wi-fi-router-round": WiFiRouterRoundIcon,
+    "wi-fi-x": WiFiXIcon,
     widget: WidgetIcon,
     "widget-2": Widget2Icon,
     "widget-3": Widget3Icon,
     "widget-4": Widget4Icon,
     "widget-5": Widget5Icon,
     "widget-6": Widget6Icon,
-    "widget-add": WidgetAddIcon,
+    "widget-plus": WidgetPlusIcon,
     "win-rar": WinRarIcon,
     wind: WindIcon,
     "window-frame": WindowFrameIcon,
@@ -2497,9 +3385,55 @@ export const iconRegistry: IconRegistry = {
     "wineglass-triangle": WineglassTriangleIcon,
     "wireless-charge": WirelessChargeIcon,
     women: WomenIcon,
+    workflow: WorkflowIcon,
+    wrench: WrenchIcon,
+    "wrench-off": WrenchOffIcon,
     xxx: XxxIcon,
-    "zip-file": ZipFileIcon,
+    yen: YenIcon,
+    "yoga-mat": YogaMatIcon,
 };
 
-/** All registered icon names. */
+/** All icon names, without the old names in `iconAliases`. */
 export const iconNames = Object.keys(iconRegistry);
+
+/** Old name → new name of each renamed icon. `iconRegistry` has both. */
+export const iconAliases: Record<string, string> = {
+    "airbuds-remove": "airbuds-x",
+    "alarm-add": "alarm-plus",
+    "alarm-remove": "alarm-minus",
+    "bag-cross": "bag-x",
+    "bill-cross": "bill-x",
+    "calendar-add": "calendar-plus",
+    "camera-add": "camera-plus",
+    "cart-cross": "cart-x",
+    "chat-dots": "chat-square-dots",
+    "chat-line": "chat-square-line",
+    "chat-square-2": "chart-square-2",
+    "chat-unread": "chat-square-unread",
+    "clipboard-add": "clipboard-plus",
+    "clipboard-remove": "clipboard-x",
+    "cloud-cross": "cloud-x",
+    "cloud-file": "file-cloud",
+    "code-file": "file-code",
+    "figma-file": "file-figma",
+    "file-remove": "file-x",
+    "gallery-add": "gallery-plus",
+    "gallery-remove": "gallery-x",
+    "home-add": "home-plus",
+    "list-cross": "list-x",
+    "map-point-add": "map-point-plus",
+    "map-point-remove": "map-point-minus",
+    "notification-lines-remove": "notification-lines-x",
+    "notification-remove": "notification-x",
+    "shield-cross": "shield-x",
+    sidebar: "panel-text-right",
+    "sidebar-minimalistic": "panel-right",
+    "ticker-star": "ticket-star",
+    "user-cross": "user-x",
+    "videocamera-add": "videocamera-plus",
+    "volume-cross": "volume-off",
+    "widget-add": "widget-plus",
+    "zip-file": "file-zip",
+};
+
+for (const alias in iconAliases) iconRegistry[alias] = iconRegistry[iconAliases[alias]];

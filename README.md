@@ -1,6 +1,6 @@
 # @cossackframework/solar-icons
 
-Tree-shakeable [Solar icon set](https://solar-icons.vercel.app/) DATA package — 1,246 icons × 6 styles, exposed as per-style SVG inner-markup strings. **Framework-agnostic, zero runtime dependencies.**
+Tree-shakeable [Solar icon set](https://solar-icons.vercel.app/) DATA package — 1,692 icons × 6 styles, exposed as per-style SVG inner-markup strings. **Framework-agnostic, zero runtime dependencies.**
 
 The `Icon` / `NamedIcon` components that render this data live in [`@cossackframework/ui`](https://github.com/cossackframework/cossack) (so they share the consumer's single renderer/core module instance). This package ships only the data + types.
 
@@ -38,6 +38,10 @@ component(NamedIcon, { name: 'eye', style: 'bold', size: 24 })
 
 Each icon export is suffixed with `Icon` (e.g. `EyeIcon`, `SettingsIcon`) to avoid collisions with common identifiers.
 
+### Renamed icons
+
+Upstream renamed 36 icons that this package had before 0.8.0, for example `cart-cross` to `cart-x`. The old names still work and are deprecated. `iconAliases` in `@cossackframework/solar-icons/registry` maps each old name to the new one. `iconNames` lists only the new names.
+
 ### Styles
 
 Solar ships six styles. The `style` prop selects one; missing styles fall back to `line`.
@@ -68,10 +72,11 @@ ICONS=eye,arrow-right,settings pnpm run build:icons
 ## Vendored source & attribution
 
 The raw SVGs under `vendor/solar-icons/` are vendored from the upstream
-[Solar icon set](https://github.com/solar-icons/solar-icons) (`@solar-icons/core`).
+[Solar icon set](https://github.com/saoudi-h/solar-icons) (`packages/core/svgs`, version 2.3.0).
 
-- Upstream repository: https://github.com/solar-icons/solar-icons
-- Vendored at upstream commit: `fb7d5678b36b04bcd8729ca07f8449b6cdb81b04`
+- Upstream repository: https://github.com/saoudi-h/solar-icons
+- Vendored at upstream commit: `15d61f14057c224d172195e094b1c182f7af8096`
+- `vendor/solar-icons/aliases.json` lists the renamed icons. It comes from `deprecatedAliases` in the upstream metadata.
 - See `vendor/solar-icons/LICENSE-THIRD-PARTY` for the upstream third-party
   license/attribution.
 

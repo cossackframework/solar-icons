@@ -4,7 +4,7 @@ import { readdirSync, statSync } from "node:fs";
 /**
  * Multi-entry build that preserves per-icon / per-style tree-shaking.
  *
- * The package exposes ~2,495 subpaths (`./eye`, `./eye/bold`, ...). For an
+ * The package exposes thousands of subpaths (`./eye`, `./eye/bold`, ...). For an
  * import like `@cossackframework/solar-icons/eye/bold` to pull only that one
  * style into a consumer's bundle, each subpath must be its own output chunk.
  * A single-entry bundle would merge every icon and defeat the whole point of

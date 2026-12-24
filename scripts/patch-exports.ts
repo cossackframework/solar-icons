@@ -45,7 +45,7 @@ async function main() {
 
     // exports: rewrite every src target to a {types, import} dist pair.
     // Core entries (".", "./types", "./registry") and every icon entry follow
-    // the same src→dist rule, so a uniform transform covers all 2,495 entries.
+    // the same src→dist rule, so a uniform transform covers all entries.
     const prevExports: Record<string, unknown> = pkg.exports ?? {};
     const nextExports: Record<string, unknown> = {};
     for (const [key, value] of Object.entries(prevExports)) {
