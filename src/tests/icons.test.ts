@@ -1,10 +1,12 @@
 import { describe, it, expect } from "vitest";
-import { iconRegistry, iconNames } from "../registry";
+import { iconAliases, iconRegistry, iconNames } from "../registry";
 import { normalizeStyle } from "../types";
 import type { IconEntry } from "../types";
 // Direct entry imports — the tree-shakeable data path consumers use.
 import { ArrowRightIcon } from "../arrow-right/index.ts";
 import { ArrowRightIcon as arrowRightBold } from "../arrow-right/bold.ts";
+import { CartXIcon } from "../cart-x/bold.ts";
+import { CartCrossIcon } from "../cart-cross/bold.ts";
 
 // This package is data-only (the Icon/NamedIcon components live in
 // @cossackframework/ui). These tests cover data correctness: the registry,
@@ -50,6 +52,52 @@ describe("icon registry", () => {
         expect(entry.broken).toBeTruthy();
         expect(entry.outline).toBeTruthy();
         expect(entry["line-duotone"]).toBeTruthy();
+    });
+});
+
+describe("the whole set", () => {
+    const styles = ["line", "bold", "duotone", "broken", "outline", "line-duotone"] as const;
+
+    it("has every Solar icon in all six styles", () => {
+        expect(iconNames.length).toBe(1692);
+        const missing = iconNames.flatMap((name) =>
+            styles.filter((style) => !iconRegistry[name][style]).map((style) => `${name}/${style}`),
+        );
+        expect(missing).toEqual([]);
+    });
+
+    it("takes its colour from the text, and stands without the outer <svg>", () => {
+        const wrong = iconNames.flatMap((name) =>
+            styles
+                .filter((style) => {
+                    const markup = iconRegistry[name][style]!;
+                    const colours = [...markup.matchAll(/\b(?:fill|stroke)="([^"]*)"/g)].map((match) => match[1]);
+                    return (
+                        !colours.includes("currentColor") ||
+                        colours.some((colour) => !["currentColor", "none", "white"].includes(colour)) ||
+                        /<svg|<use|xlink:/.test(markup)
+                    );
+                })
+                .map((style) => `${name}/${style}`),
+        );
+        expect(wrong).toEqual([]);
+    });
+
+    it("gives each id to one drawing", () => {
+        const ids = iconNames.flatMap((name) =>
+            styles.flatMap((style) => [...iconRegistry[name][style]!.matchAll(/\bid="([^"]*)"/g)].map((match) => match[1])),
+        );
+        expect(new Set(ids).size).toBe(ids.length);
+    });
+
+    it("keeps the old names of renamed icons", () => {
+        expect(Object.keys(iconAliases)).toHaveLength(36);
+        for (const [alias, name] of Object.entries(iconAliases)) {
+            expect(iconNames).toContain(name);
+            expect(iconNames).not.toContain(alias);
+            expect(iconRegistry[alias]).toBe(iconRegistry[name]);
+        }
+        expect(CartCrossIcon).toBe(CartXIcon);
     });
 });
 
