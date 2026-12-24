@@ -24,7 +24,6 @@ jobs:
         with:
           node-version: '22'
           cache: 'pnpm'
-          registry-url: 'https://registry.npmjs.org'
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
@@ -45,7 +44,11 @@ jobs:
       - name: Build (compile src → dist)
         run: pnpm build
 
+      # Trusted publishing needs npm 11.5.1 or later. Node 22 comes with npm 10.
+      - name: Update npm
+        run: npm install --global npm@11
+
+      # npm trusts this workflow file (publish.yml) of this repository.
+      # Do not inject a token.
       - name: Publish @cossackframework/solar-icons
-        run: pnpm publish --access public --no-git-checks
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --access public
