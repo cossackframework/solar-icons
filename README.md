@@ -1,6 +1,6 @@
 # @cossackframework/solar-icons
 
-Tree-shakeable [Solar icon set](https://solar-icons.vercel.app/) DATA package — 1,692 icons × 6 styles, exposed as per-style SVG inner-markup strings. **Framework-agnostic, zero runtime dependencies.**
+Tree-shakeable [Solar icon set](https://github.com/saoudi-h/solar-icons) DATA package — 1,692 icons × 6 styles, exposed as per-style SVG inner-markup strings. **Framework-agnostic, zero runtime dependencies.**
 
 The `Icon` / `NamedIcon` components that render this data live in [`@cossackframework/ui`](https://github.com/cossackframework/cossack) (so they share the consumer's single renderer/core module instance). This package ships only the data + types.
 
