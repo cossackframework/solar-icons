@@ -1,10 +1,8 @@
 # @cossackframework/solar-icons
 
-Tree-shakeable [Solar icon set](https://github.com/saoudi-h/solar-icons) DATA package — 1,692 icons × 6 styles, exposed as per-style SVG inner-markup strings. **Framework-agnostic, zero runtime dependencies.**
+The [Solar icon set](https://github.com/saoudi-h/solar-icons) as data: 1,692 icons in 6 styles. Each value is the SVG markup inside `<svg>`. The package has no dependencies.
 
-The `Icon` / `NamedIcon` components that render this data live in [`@cossackframework/ui`](https://github.com/cossackframework/cossack) (so they share the consumer's single renderer/core module instance). This package ships only the data + types.
-
-Every icon ships as **one file per style**, so importing a single style of a single icon pulls only that markup into the bundle.
+The `Icon` and `NamedIcon` components of [`@cossackframework/ui`](https://github.com/cossackframework/cossack) draw the icons.
 
 ## Install
 
@@ -12,31 +10,31 @@ Every icon ships as **one file per style**, so importing a single style of a sin
 pnpm add @cossackframework/solar-icons
 ```
 
-No peer dependencies — this package is data-only.
-
 ## Usage
 
 ```ts
-// Icon data (this package):
-import { EyeIcon } from '@cossackframework/solar-icons/eye'        // all styles (IconEntry)
-import { EyeIcon } from '@cossackframework/solar-icons/eye/bold'   // one style (string) — max tree-shake
+import { EyeIcon } from '@cossackframework/solar-icons/eye'       // all styles
+import { EyeIconBold } from '@cossackframework/solar-icons/eye'   // one style
 
-// The component (from @cossackframework/ui):
-import { Icon } from '@cossackframework/ui'
+import { Icon, NamedIcon } from '@cossackframework/ui'
 import { component } from '@cossackframework/renderer'
 
-// Fixed icon (tree-shakeable): import the entry, pass to Icon.
 component(Icon, { entry: EyeIcon, style: 'bold', size: 24 })
-
-// Dynamic name lookup (runtime data): carries the full registry.
-import { NamedIcon } from '@cossackframework/ui'
 component(NamedIcon, { name: 'eye', style: 'bold', size: 24 })
 ```
 
-- **Data import** — the tree-shakeable path. Import icon data directly from `@cossackframework/solar-icons/<name>` (all styles) or `@cossackframework/solar-icons/<name>/<style>` (one style). Only what you import is bundled.
-- **`NamedIcon`** — dynamic name-based lookup. Carries the full registry dependency; use it when the icon name comes from data.
+A bundler keeps only the exports that you import. `NamedIcon` contains every icon, so use it only when the name comes from data.
 
-Each icon export is suffixed with `Icon` (e.g. `EyeIcon`, `SettingsIcon`) to avoid collisions with common identifiers.
+The names are `<Name>Icon` for the entry and `<Name>Icon<Style>` for one style, for example `EyeIconLineDuotone`.
+
+### Upgrade to 0.9.0
+
+Each icon is now one module. Import a style by its name, not by its path:
+
+```diff
+-import { EyeIcon } from '@cossackframework/solar-icons/eye/bold'
++import { EyeIconBold } from '@cossackframework/solar-icons/eye'
+```
 
 ### Renamed icons
 
@@ -44,7 +42,7 @@ Upstream renamed 36 icons that this package had before 0.8.0, for example `cart-
 
 ### Styles
 
-Solar ships six styles. The `style` prop selects one; missing styles fall back to `line`.
+Solar ships six styles. The `style` prop selects one; a missing style falls back to `line`.
 
 | key           | Solar source folder |
 |---------------|---------------------|
@@ -55,18 +53,12 @@ Solar ships six styles. The `style` prop selects one; missing styles fall back t
 | `outline`     | Outline             |
 | `line-duotone`| LineDuotone         |
 
-## Regenerating
+## Build
 
-The `src/<icon>/` folders and `src/registry.ts` are **generated** from the vendored SVG source. To regenerate (e.g. after upgrading the vendored source):
-
-```sh
-pnpm run build:icons
-```
-
-To curate a subset during development, set the `ICONS` env var (comma-separated kebab names):
+`pnpm build` writes `dist` from the SVG files in `vendor/solar-icons`. To build only some icons, set `ICONS`:
 
 ```sh
-ICONS=eye,arrow-right,settings pnpm run build:icons
+ICONS=eye,arrow-right,settings pnpm build
 ```
 
 ## Vendored source & attribution
@@ -80,4 +72,4 @@ The raw SVGs under `vendor/solar-icons/` are vendored from the upstream
 - See `vendor/solar-icons/LICENSE-THIRD-PARTY` for the upstream third-party
   license/attribution.
 
-The generator (`src/scripts/build-icons.ts`) reads `vendor/solar-icons/<Category>/<Style>/<Name>.svg`.
+The generator (`scripts/build-icons.ts`) reads `vendor/solar-icons/<Category>/<Style>/<Name>.svg`.

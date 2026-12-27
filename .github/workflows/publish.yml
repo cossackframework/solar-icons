@@ -28,21 +28,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      # The generated src/<icon>/ files are committed to the repo, so no
-      # `build:icons` step is needed (that regenerates src/ from vendored SVGs).
-      # `build` below compiles the committed TypeScript src/ to dist/ — REQUIRED
-      # before publish: Node/esbuild refuse to type-strip .ts inside node_modules,
-      # so the published tarball must ship compiled JS. The `patch-exports` step
-      # (run by `build`) rewrites package.json's main/types/exports → dist.
+      - name: Build and test
+        run: pnpm test
 
       - name: Type check
-        run: pnpm tsc --noEmit
-
-      - name: Run tests
-        run: pnpm test -- --run
-
-      - name: Build (compile src → dist)
-        run: pnpm build
+        run: pnpm typecheck
 
       # Trusted publishing needs npm 11.5.1 or later. Node 22 comes with npm 10.
       - name: Update npm

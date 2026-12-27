@@ -16,7 +16,7 @@ try {
     const tarball = readdirSync(folder).find((file) => file.endsWith(".tgz"));
     writeFileSync(path.join(folder, "package.json"), '{ "private": true }\n');
     run("npm", ["install", "--silent", "--offline", "--ignore-scripts", `./${tarball}`], folder);
-    for (const entry of ["", "/types", "/registry", "/heart", "/heart/bold"]) {
+    for (const entry of ["", "/types", "/registry", "/heart", "/file-remove"]) {
         run(process.execPath, ["--input-type=module", "-e", `await import("@cossackframework/solar-icons${entry}")`], folder);
     }
     console.log("[check-package] Node can import the packed package");
