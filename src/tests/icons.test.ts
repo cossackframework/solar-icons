@@ -1,12 +1,10 @@
 import { describe, it, expect } from "vitest";
-import { iconAliases, iconRegistry, iconNames } from "../registry";
-import { normalizeStyle } from "../types";
-import type { IconEntry } from "../types";
-// Direct entry imports — the tree-shakeable data path consumers use.
-import { ArrowRightIcon } from "../arrow-right/index.ts";
-import { ArrowRightIcon as arrowRightBold } from "../arrow-right/bold.ts";
-import { CartXIcon } from "../cart-x/bold.ts";
-import { CartCrossIcon } from "../cart-cross/bold.ts";
+import { iconAliases, iconRegistry, iconNames } from "../../dist/registry.js";
+import { normalizeStyle } from "../../dist/types.js";
+import type { IconEntry } from "../../dist/types.js";
+import { ArrowRightIcon, ArrowRightIconBold } from "../../dist/arrow-right.js";
+import { CartXIconBold } from "../../dist/cart-x.js";
+import { CartCrossIcon, CartCrossIconBold } from "../../dist/cart-cross.js";
 
 // This package is data-only (the Icon/NamedIcon components live in
 // @cossackframework/ui). These tests cover data correctness: the registry,
@@ -97,7 +95,8 @@ describe("the whole set", () => {
             expect(iconNames).not.toContain(alias);
             expect(iconRegistry[alias]).toBe(iconRegistry[name]);
         }
-        expect(CartCrossIcon).toBe(CartXIcon);
+        expect(CartCrossIconBold).toBe(CartXIconBold);
+        expect(CartCrossIcon.bold).toBe(CartXIconBold);
     });
 });
 
@@ -124,13 +123,11 @@ describe("per-icon entry data (all-styles import)", () => {
     });
 });
 
-describe("per-style import (single-style data)", () => {
-    it("a per-style import is a bare SVG-inner-markup string", () => {
-        // Same icon, single style: a string (not an object).
-        expect(typeof arrowRightBold).toBe("string");
-        expect(arrowRightBold.length).toBeGreaterThan(0);
-        // And it matches the bold value on the all-styles entry.
-        expect(arrowRightBold).toBe(ArrowRightIcon.bold);
+describe("one style", () => {
+    it("is the markup without the outer <svg>", () => {
+        expect(typeof ArrowRightIconBold).toBe("string");
+        expect(ArrowRightIconBold.length).toBeGreaterThan(0);
+        expect(ArrowRightIconBold).toBe(ArrowRightIcon.bold);
     });
 });
 
